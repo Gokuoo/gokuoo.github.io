@@ -15,10 +15,10 @@ Movies,#genre#
 [SD]bollywood_classic_romania,https://stream1.freetv.fun/32f5229fbb8cc5f7453e490abcc7c25396bcda931b7460320023e872da5ed2fa.m3u8
 [BD]cctv-11戏曲,https://stream1.freetv.fun/30d304ab7f1c2c8a609f96902e0346ae3e5b24d212d4fbcd20f7933bc45e6eb8.ctv
 [BD]cctv11,https://stream1.freetv.fun/9a37f4212eaa2f3bd423f5976c2b43ccb446de7f2c5b1102f20858cac869dd19.m3u8
-[HD]cctv-6hd,https://stream1.freetv.fun/552690b9478fb5a4c63090f7b4a791b9898481eb4f637dea1af4cc56150ba31d.m3u8
+[BD]cctv-6hd,https://stream1.freetv.fun/552690b9478fb5a4c63090f7b4a791b9898481eb4f637dea1af4cc56150ba31d.m3u8
 [BD]cctv8,https://stream1.freetv.fun/4bdb622b9323106fefcd68479b8ae140c393fc8a50e6fb82832591e9505f90f7.m3u8
-[HD]cctv-第一剧场,https://stream1.freetv.fun/62caf261ff5c23c742e464f4875e53eaff8f262cdd1ea1b612a6537163a32a7a.m3u8
-[HD]chc动作电影,https://stream1.freetv.fun/2522efdef1606bf100dc474e08eed75036e6f33bd62a47a54ddf6a00b79b0ce7.m3u8
+[BD]cctv-第一剧场,https://stream1.freetv.fun/49f523cef82fbdfa518e47a344347038bfa77373f34c1393dc506ba18516d582.m3u8
+[BD]chc动作电影,https://stream1.freetv.fun/2522efdef1606bf100dc474e08eed75036e6f33bd62a47a54ddf6a00b79b0ce7.m3u8
 [BD]chc家庭影院,https://stream1.freetv.fun/7190c4b7871ed14335fec665c7ff14ebab77801737479b3fdafc4c6d908886ed.m3u8
 [BD]chc影迷电影,https://stream1.freetv.fun/e19f53c2ac2bb7cbd8a9efd6fab6690900c57cd2c8b45b9c910538be57f714d1.m3u8
 [VGA]cine.ar,https://stream1.freetv.fun/aed23ee96d3db19b897995396a7273ef2fe78c7826fec5ce3ffbb32d7fbf1ffe.m3u8
@@ -31,7 +31,7 @@ Movies,#genre#
 [SD]galaxy4,https://stream1.freetv.fun/2f734e054a53ad271b7ae25f076586bb79f5d1e902b2f2012681c18eda470eb2.m3u8
 [HD]hbo,https://stream1.freetv.fun/7e154d3ba0994a6d902f0a03ae0ac260fd826712e7b1b5077b3d086c8fc7cb8e.ctv
 [HD]hbo_2,https://stream1.freetv.fun/e994483e88fba483a138528ec4b59934e7e446376f2e225b09378bc8f2eb38b8.ctv
-[BD]hbo_3,https://stream1.freetv.fun/93cee5e9513b79d63289044f4dd1ba2b04870c267cc7935e32560c0adbd7a05c.m3u8
+[BD]hbo_3,https://stream1.freetv.fun/4b13893904ed2ef7766ec34cafb1cab4bcd9dce38489a30aafb99c94e1969c9c.m3u8
 [VGA]hbo_asia,https://stream1.freetv.fun/ef4058bb06183138fcdabd0aed99e004085100f879da21a712edca84b525d31a.ctv
 [HD]hbo_family,https://stream1.freetv.fun/51e124a6ee48829a3ff0e30c95e3860be79d3739e28282f6d69afeeebc5159ed.m3u8
 [HD]hbo_plus,https://stream1.freetv.fun/f111935acab3f0ea866d0ab140a6752ba41368a3a8ad1650890eac603a869284.m3u8
@@ -45,6 +45,7 @@ Movies,#genre#
 [BD]mozi_plus,https://stream1.freetv.fun/0ce2b5b64839edab36638698ea2a4b1231a58176f6c751697502e7760f6facf9.m3u8
 [BD]new_tm,https://stream1.freetv.fun/414b1430bd3732972b3255924a9c4234adf97fcf41e47c08bddcc587b09f6d38.m3u8
 [BD]globo_rj,https://stream1.freetv.fun/2b0b57bd90eb3c995e9e71b4b28e3bb6a6684423a9bfc50e7c03d5bc5e3554f3.m3u8
+[BD]osn_movies_action,https://stream1.freetv.fun/385425f3cdc7c892927b0d80b7d35e23e97a61abd94ca2cef72c59adf61628af.m3u8
 [HD]ayaz_tv,https://stream1.freetv.fun/fd3d9ba1982b1ac9ea7247e467383b4ab22a3ee4fc29baefa316bdbe8f18263f.m3u8
 [BD]sony_movies,https://stream1.freetv.fun/59feb0601db8fc945a1313e11a6a0ebe1f68c76762c9b614e41fb1ff4e90a81e.m3u8
 [HD]space_brazil,https://stream1.freetv.fun/104f2908f7f750c7428479326f1105d39543f40d613321a11c49c8aca186415f.m3u8
@@ -68,9 +69,9 @@ Movies,#genre#
 [BD]zee_cinema,https://stream1.freetv.fun/5a89c3e636a00efc2bf03f8b9b2a01dcede777610062d9ba39db173d9e7d0145.m3u8
 [HD]zece_tv,https://stream1.freetv.fun/d1997c5cf789c638ce5b090847f8c4443034175a67acbf2560a613835c760acf.m3u8
 [VGA]哈尔滨影视,https://stream1.freetv.fun/b681acfb3d9cf5bc9d056d8513a6f1ef9ead223fe349f541e02a39edfabbd88a.m3u8
-[BD]广东影视,https://stream1.freetv.fun/71e5da706bbb26461d666f16dfe819c08859461e705e79cb6ec7d5bf3642052e.ctv
-[VGA]湖南电视剧,https://stream1.freetv.fun/ebe632d9d3471cff9d57bb252f6f25bae72ee32655ecd9a7f1ed44ad4407d7a5.m3u8
-[BD]经典香港电影,https://stream1.freetv.fun/ff96b1e65b5eb81db7b27a7ba467f8dd81363f1560e54d999886a4802d0c51d8.ctv
+[VGA]广东影视,https://stream1.freetv.fun/71e5da706bbb26461d666f16dfe819c08859461e705e79cb6ec7d5bf3642052e.ctv
+[VGA]湖南电视剧,https://stream1.freetv.fun/04681be00a082456d4aa9991265615bd0818f38d2e042c22b8ad47b6e05c615b.m3u8
+[VGA]经典香港电影,https://stream1.freetv.fun/ff96b1e65b5eb81db7b27a7ba467f8dd81363f1560e54d999886a4802d0c51d8.ctv
 [BD]龙华戏剧,https://stream1.freetv.fun/cbeaa4ff275775503abd72700a86060b326b8b330081c66a39761832a36cc393.ctv
 [BD]龙华日韩,https://stream1.freetv.fun/6c824fe570814a49e3ed36b57367fca68435c47c50d1d5d5127ae9b365ac4bda.ctv
 [BD]龙华洋片,https://stream1.freetv.fun/e1d32e7136e33c0af1e0e8b986e9fa57ca02e6041fddef13e4700f6403f857b2.ctv
@@ -90,7 +91,7 @@ Entertainment,#genre#
 [HD]bravo,https://stream1.freetv.fun/77cdece20771eb772768ac2270ce18dcb977f80503db448fbd9be505be523989.m3u8
 [BD]big_tv,https://stream1.freetv.fun/ff10725715a2c1408f09a7df50a84a08cf5f8273a6e5402c1467de0a9fc2611c.m3u8
 [BD]news12_plus_long_island,https://stream1.freetv.fun/65863b150a9cc44389ad0f3d10dc2da9b74a2957c88f1f7668bb631a2c29ce24.m3u8
-[BD]cctv-3hd,https://stream1.freetv.fun/6ee87409bd6cec731bf0b2eb26577eb7f96b954e98f68fbd012885ad1159cc69.m3u8
+[HD]cctv-3hd,https://stream1.freetv.fun/6ee87409bd6cec731bf0b2eb26577eb7f96b954e98f68fbd012885ad1159cc69.m3u8
 [VGA]telecafe,https://stream1.freetv.fun/4b8e36f29439cea8434856cccd5c44d29b024825599297fc8976c546ebc8c5de.m3u8
 [BD]telesur,https://stream1.freetv.fun/bda61f09b58fb05dea8e9718ab0c74685d871696529c6ffd0440fcd6fc4632b7.m3u8
 [VGA]trece,https://stream1.freetv.fun/d868525621fa99ab35b6ee26db82ef45115795b8addc81d90d7b7cf26a8e9476.m3u8
@@ -100,17 +101,21 @@ Entertainment,#genre#
 [HD]colors_tamil,https://stream1.freetv.fun/84acf7c8e9bbfc1a8ca803b28d5e4d2660439afed51191f2fb5b77499b3479ff.m3u8
 [HD]dmc_drama,https://stream1.freetv.fun/8197f9eb83db50b64e192b6238c0359717b6bdb66992fa35273d886b8946844b.m3u8
 [HD]dmc,https://stream1.freetv.fun/b954e78262f13ab233a2f8345175ac3405739078597f7a005d44aec3e0bc40c1.m3u8
-[BD]demais_tv,https://stream1.freetv.fun/7f6d0346e470265fd4ad47e1619ce6ead19971682fb6092e0de851a96e0feaad.m3u8
+[HD]demais_tv,https://stream1.freetv.fun/7f6d0346e470265fd4ad47e1619ce6ead19971682fb6092e0de851a96e0feaad.m3u8
 [BD]etv_telugu,https://stream1.freetv.fun/2bd502a0eed4290563a952a0cb2e7ecab48644a1c9495ba1ed60eec08ee1d73f.m3u8
 [BD]estrella_tv,https://stream1.freetv.fun/8f4ab5e2e5af6e401f404d4d42824048224dc3e21854d6273129e21a1eb5e8af.m3u8
-[BD]fashiontv,https://stream1.freetv.fun/e5020ffcc62bd818f8bc744ce1d055f559f430ec8a5f89c0622543b81470a626.m3u8
+[HD]fashiontv,https://stream1.freetv.fun/5eb71807b6d4a9f2f5b190dccfa4671391aa4ac03cf8ecbd6bdc902200b8c229.m3u8
 [BD]favorit_tv2,https://stream1.freetv.fun/91eefae81acc6d5a3d18b6e4746dc484da66f96ddfb6356ed843e5c5fac43c18.m3u8
 [BD]global_tv,https://stream1.freetv.fun/8162d5c744d36459c439a78f0e1c9e169aeb8fb0484c191fb1506a7eb4f93fb0.m3u8
 [HD]bein_gourmet,https://stream1.freetv.fun/1145dd6f17a49789804e79fcbd6065f1720855863b388025bc020e9fd9e08550.m3u8
 [BD]cnn_h,https://stream1.freetv.fun/3392798eaa6bb88dc4a6d08c4b1a4f850c1697da3703a9ac05795cc965e5e585.m3u8
 [VGA]life_tv,https://stream1.freetv.fun/c62bdd796e073a7a1b4784b8b5c22c83ca046e1dd288c8c5e8a850418c2fe796.m3u8
 [HD]atv_colombia,https://stream1.freetv.fun/13f1398c6058ee0c71874576aae1e95f37396da42a5ce3f92c746df97748f90b.m3u8
+[HD]itv2,https://stream1.freetv.fun/e2e31321f0d62400452c850921efd11a7df991b25692b53b4a497a6509e6e1f0.m3u8
+[BD]itv3,https://stream1.freetv.fun/21e731568029977fbc3c09bd574ec7daef7887179d4be2511baca2b2acfb2310.m3u8
 [BD]7_info,https://stream1.freetv.fun/397de08cf17928e20d3245dd09489a9476520cd65ce6babf58eac69ca1005db4.m3u8
+[HD]kral_pop_tv,https://stream1.freetv.fun/3b7dee146e0537f485e7d41915dc76bc4d3db42abb4bbecace4ebd0489cab9cd.m3u8
+[HD]sky_kids,https://stream1.freetv.fun/1471a0f0eba8146fd6c0561ca397c1703b15806ebac8d9861ac86887adb75de5.m3u8
 [BD]lifetime,https://stream1.freetv.fun/b0db97c2c772d25e51f7177b908cfed5d508c8bec2543995a7a7b222616aadc7.m3u8
 [BD]lualua_tv,https://stream1.freetv.fun/773a9c8acf526526d85d34be96f0c4aebbc35df89c667a1f4798dc5fd8f2fa2e.m3u8
 [HD]mbc_plus_variety,https://stream1.freetv.fun/b734b1728e7183e82b6668d85e6d782674495cbbe0c65c7bba7853f14ac26f75.m3u8
@@ -146,7 +151,7 @@ Entertainment,#genre#
 [HD]serie_club,https://stream1.freetv.fun/49970d41a37b83ca28a8c06e707bd9d4bda52e51017c2f7332bea836dcd779de.m3u8
 [BD]trt_muzik,https://stream1.freetv.fun/de22064468744e37efb9647ef3c106b20a5d47bee548c07869f681bdc96e1cb1.m3u8
 [HD]gtn_canada,https://stream1.freetv.fun/11d037861fcdd505f9c4285657c0d2817474e5c1190463694e0bef5a817f0048.m3u8
-[HD]play_tv,https://stream1.freetv.fun/6a80bf7ea0c58507cbdb09eccce1e38519645a95724da9320d16a51b8fea1b99.m3u8
+[VGA]play_tv,https://stream1.freetv.fun/6a80bf7ea0c58507cbdb09eccce1e38519645a95724da9320d16a51b8fea1b99.m3u8
 [HD]tv8,https://stream1.freetv.fun/e8f4a495c1cb45eeaab6f1a49e0ceb4a863cb0ba9a70b8251a54b58e5a092e59.m3u8
 [VGA]atv_plus,https://stream1.freetv.fun/f349080d4631a41e91634a88cf5f68af55a85a8239f6ecd5fd5ee69f611ba075.m3u8
 [VGA]tvc,https://stream1.freetv.fun/956a2bdf590c4903850f8cbf240d589c9bf49c53ac15984a72ac29941c9bbbc0.m3u8
@@ -173,7 +178,7 @@ Entertainment,#genre#
 [BD]oli_tv,https://stream1.freetv.fun/36d5a203aeb6775bdc33413d97faafd7e02b2b68780f1b4642c2551d6f3fc2f9.m3u8
 [HD]吉林综艺文化,https://stream1.freetv.fun/6ae4ffafe3b4d1c07ff72d446295aa3a8e9112efcdc77da98792f23176e45514.m3u8
 [VGA]哈尔滨娱乐,https://stream1.freetv.fun/2bbb83987353f278de8023703a2c974ccdd5042777367191c1b91edaeab5eedd.m3u8
-[HD]广西综艺旅游,https://stream1.freetv.fun/daf3dbf6d04bf3379c9219793315c3160019d47e28323281ac04e53c4372d579.m3u8
+[BD]广西综艺旅游,https://stream1.freetv.fun/daf3dbf6d04bf3379c9219793315c3160019d47e28323281ac04e53c4372d579.m3u8
 [HD]湖南娱乐,https://stream1.freetv.fun/d823f63f178d27fa744c94a23baa86fac9d249923cf03843d769b3bae2e70a8a.m3u8
 
 Generic,#genre#
@@ -203,6 +208,7 @@ Generic,#genre#
 [BD]astro_vinmeen,https://stream1.freetv.fun/36b4c372499452dcb18ffe9daad73bf44e1d6fe3196848daa3f4039d0b580af5.m3u8
 [VGA]namdhari_tv,https://stream1.freetv.fun/c031b409def770eb73e6c20387e8f2c3cd855d76aebe4343b49a108a2b7a6e20.m3u8
 [SD]b4u_movies,https://stream1.freetv.fun/64c0d1d12eee3a96b92ce1ba0e583f1f8939754eb029773aa1d7d909f514449e.m3u8
+[SD]b4u_music,https://stream1.freetv.fun/04d2d814b99ac6a018eecd97d4337b8aa0cd1f3c515bff65bb09ed2514e48f72.ctv
 [BD]bfm_tv,https://stream1.freetv.fun/804a3a7e03c7073353285b7b114a0637f69edacbba243dd8b92054aac9d0ee7d.m3u8
 [HD]brtv,https://stream1.freetv.fun/01f91d9137ef9d39e3e3f2633d788bd1f9a75cbd25c3c14f11c2e062b867334e.m3u8
 [BD]beyaz_tv,https://stream1.freetv.fun/4d4add30901e2f859cd70b4c88047c07e4b443a5e9b26b0659282d23f84f5f19.m3u8
@@ -214,7 +220,7 @@ Generic,#genre#
 [HD]cctv-8k超高清,https://stream1.freetv.fun/05906e877c5f810d88781ba5fde9ae5a2cf8e00cfdee254673f6c2add3557130.m3u8
 [SD]cctv1,https://stream1.freetv.fun/4a250dafef7349ead704088bec3993f3cd3b2cdcb604f23bbf700da31434fa08.m3u8
 [BD]cctv12,https://stream1.freetv.fun/6f4520a649957c1068efd36c848b994de2752266a929a4f9a50dba84b9baf9b7.m3u8
-[HD]cctv-4中文国际,https://stream1.freetv.fun/eeac560cb2db13aa0ea2094ca16c2fde31ce7b721769652b927d23ff56e9dee4.m3u8
+[BD]cctv-4中文国际,https://stream1.freetv.fun/eeac560cb2db13aa0ea2094ca16c2fde31ce7b721769652b927d23ff56e9dee4.m3u8
 [SD]cetv2,https://stream1.freetv.fun/90471f26db176cf7b25ab7296e8c9ce10eb34ea729dc382c19f8ca491d5e7670.ctv
 [BD]rt_en_français,https://stream1.freetv.fun/1d8901c7d5a17a912fb3e462330daaaa5c278b824be2d1447f029f9e002867d4.m3u8
 [HD]crtv,https://stream1.freetv.fun/bca4321fc8ed6d0bce47721093dd3b8d875486f10091bf345cdb11c31255dc3b.m3u8
@@ -228,7 +234,7 @@ Generic,#genre#
 [VGA]caracol_internacional,https://stream1.freetv.fun/9f9103076f665a1ad209a9105a9e4d772cb4f9569ae9545a5d41bed07bb48f63.m3u8
 [SD]canal_rural,https://stream1.freetv.fun/8f7e5a2adea879eea165fa24ddd3efc8e302c8f3f00f211db70253ec49358d1f.m3u8
 [BD]las_estrellas,https://stream1.freetv.fun/222a7a692025c38eac5887082e2c84a916593d6f0baf0a76ec037d28057ab33e.m3u8
-[BD]canale_italia,https://stream1.freetv.fun/2fb49498e165400a8430a8af0e415ca7d59027c2e4894ce5e0fc90c4669764a9.m3u8
+[HD]canale_italia,https://stream1.freetv.fun/2fb49498e165400a8430a8af0e415ca7d59027c2e4894ce5e0fc90c4669764a9.m3u8
 [HD]canale_7,https://stream1.freetv.fun/d70d45c90d0f7bdc162acf4dd5b64d1b9998dca6af8622a34b93e1c399cfb3d1.m3u8
 [VGA]chacra_tv,https://stream1.freetv.fun/e5645694175907537230f217bb935a31ceb66f9dccde142457a6138cbd4816ed.m3u8
 [HD]casma_tv,https://stream1.freetv.fun/90cbda27de4a19bb573b841fde6ba6aa715defad4e66acee5b9c1521933957d9.m3u8
@@ -237,7 +243,6 @@ Generic,#genre#
 [SD]dd_punjabi,https://stream1.freetv.fun/ca576f56a2e5d337f500a76c03cd5de6a1381bc2eab381a0a59ee2fc3e001f72.m3u8
 [SD]dd_national,https://stream1.freetv.fun/a8e09663ee61f0c8ac831e5de5b40b2c010fd351169f052331741854132ed553.m3u8
 [BD]deejay_tv,https://stream1.freetv.fun/17956d69d146e1e295f299d9b2b58406722e46803cad54b1dd58cc01ce2d8a29.m3u8
-[BD]don_de_dieu_tv,https://stream1.freetv.fun/0a9aeece5d6bda0139bf5cdcf492f96a13fa0c6e3ac57d4a285946d2b59c945c.m3u8
 [BD]das_erste,https://stream1.freetv.fun/fa5370c275a3151df8736e907000734e08be672d1022a105c1770a189586cce6.m3u8
 [BD]discovery_channel,https://stream1.freetv.fun/e281970b0f0ec4e096a1d1a09ecf8558ae5053e7cd381e7235e1d4231cb142e0.m3u8
 [HD]bein_drama_1,https://stream1.freetv.fun/e546fa4f7e334ecb073b4dd63e89c5f7ec06b1ac1e3e616dbac6c9bdd9a037f3.m3u8
@@ -248,6 +253,7 @@ Generic,#genre#
 [BD]ennahar_tv,https://stream1.freetv.fun/8f5ab171570732410a65e80ced69e27732befaaa1d846fecb1f61a9a3a618973.m3u8
 [BD]bharat_express,https://stream1.freetv.fun/8f3598af393f3f503228d1e6c7c1d194cbb78ed6b99b4dd2d93a9411d44763fc.m3u8
 [BD]sports_first_tv,https://stream1.freetv.fun/956a73d8f32acaedea63e068c8d0693bf266c198ac8d3e9a6357638cbdd08b4d.m3u8
+[BD]fortuna_tv,https://stream1.freetv.fun/514dbbf1b6706be91fcdcd33962aad1ec97c52dfdc7d5e34ba058dc1968e2d46.m3u8
 [BD]france_3,https://stream1.freetv.fun/ed335c1eab014433a2a2c1181f0c919808a62ed20f16b32d37584c3b38ca78f7.m3u8
 [BD]france_4,https://stream1.freetv.fun/47c542f01b8b42b016d0b281a44768dde435243f805971f07915be4a6f530ec8.m3u8
 [BD]r_plus_gold,https://stream1.freetv.fun/0bafed099ffec6195d82b12ad7f4dafa1533e5a09678b94235b19183c56427aa.m3u8
@@ -255,20 +261,26 @@ Generic,#genre#
 [BD]hsn,https://stream1.freetv.fun/2f5259a3e017ed9b99875e2528e2251aaf1a9be071c0c948c23dcda02397d7c0.m3u8
 [BD]tvr_1,https://stream1.freetv.fun/f20ef70a48b38a9dde15ce3bd0ca3e26bc86c9d9139badc769ea1238d1cf62b8.m3u8
 [BD]htv5,https://stream1.freetv.fun/efccdef928081449b12ab7ce798ed8c26b9943ecb4ed42ccb54465dac5b57596.m3u8
+[BD]itv1,https://stream1.freetv.fun/504ecdf1044aadd788878d57be20f56b93f04fc9b88faa566a0514097fa82e12.m3u8
+[HD]tv_1,https://stream1.freetv.fun/32c0849e6e551ca2f1a2158cacf15f29aa1f249a4770fef8ba9507c1717b3ede.m3u8
 [HD]smart_tv,https://stream1.freetv.fun/34181aba97b84c86865dcb0c166b8d0860258e7184136c3363b5292a3b3574d6.m3u8
 [HD]italia_1,https://stream1.freetv.fun/5d9cf252eac1dd77c2176a34e6422e9a57b1ae289228e05d85ad9ed74cb09203.m3u8
 [VGA]jordan_tv,https://stream1.freetv.fun/fc332f742ed1f433349442a2e253c797681bf936376369fc9ccdee0d5c75a37d.ctv
 [VGA]filmbox_plus_festival,https://stream1.freetv.fun/0575eb6ee3ead9097c643c165e60c34d49152f7054a24b4111de592db49efef6.m3u8
 [HD]kbs_tv,https://stream1.freetv.fun/b0235700d2f02fe4e331b7b45cbf0477c84eb0921a82e5b45ac318bd711c82d8.m3u8
 [HD]kctv,https://stream1.freetv.fun/357b4cea34cbcf38b39f8e2b1e223e136a0d42fbdd377affb81ae55d3a589eb0.m3u8
+[BD]ksa_sports_1,https://stream1.freetv.fun/cc9133dc1baf50c3f59b3503d807e8690f6264a78f30538b9de2df4b8c611c1a.m3u8
 [BD]ktv,https://stream1.freetv.fun/48bee50172084a4456c6667ebfd815c77645eab10671d1b71f8d9d49f412db8d.m3u8
 [BD]rt_india,https://stream1.freetv.fun/64e581d8464d806bf5b2eddd70bef6629f15c5b1118b62f39452d8141b85ca8c.m3u8
 [BD]kuriakos_tv,https://stream1.freetv.fun/d1b22c3ca9dbbcfd5a907c651c4761150341c1bc433957188b4649c5cb57a3b4.m3u8
+[HD]kanal_32,https://stream1.freetv.fun/31c8a31125a324b1b190dfb173ca07d0d39163936ae6bffc7a5a0858c6d321fb.m3u8
 [HD]sos_kanal_plus,https://stream1.freetv.fun/43ba59d8c7ef0fcd9de61b1eadb5dc30cbb01d19fcd66397f2f0894d9c6dbb7c.m3u8
+[BD]icel_tv,https://stream1.freetv.fun/b87cfb7da0c8e03b478186747a38713061bbaa775447f7b77cf95f7bd707fc8f.m3u8
 [BD]kuwait_tv1,https://stream1.freetv.fun/3bae730caab9fd023b0b4af24d4e956bb38b7afdd1da81e0be47cc51ffdb6170.ctv
 [BD]la7,https://stream1.freetv.fun/a368f9b0e31bb2e9763d6d7d49a1b1c1edfd279a880183e4ac39cec1ee71be04.m3u8
 [HD]cnbc_europe,https://stream1.freetv.fun/6054086ed26a89fc4506dc1aeef0cd2239a77a501dcab2da342c40276caa24a7.m3u8
-[HD]lider_tv,https://stream1.freetv.fun/68a93dff1f0a83b139bdc2b7bc482bf63fa647e2d56888c88a20b56c93098d17.m3u8
+[BD]bahrain_international,https://stream1.freetv.fun/5064e07a0f583ec97b27161f6124c90177f8f2d7ada804e2284a214b7675f5ee.m3u8
+[HD]line_tv,https://stream1.freetv.fun/ebe7fe20beb53c0b772dd49cb065b15ab6168796c57772233c8dda54daa47d44.m3u8
 [BD]logos_tv,https://stream1.freetv.fun/50aae27394045bc655fc35c37d2f09a3df445d8feef1ae9412fe7a7af8156a44.m3u8
 [BD]m4_sport,https://stream1.freetv.fun/ddf2b9bf8d3a4170572d61013de02354c11815c672423a0c45fa52448b48eb11.m3u8
 [SD]m6_sd,https://stream1.freetv.fun/b25a9dcd51be94580e55a9d6dc7e30d0240e3d5d31966b7456ebf1bcf80408a8.m3u8
@@ -277,15 +289,16 @@ Generic,#genre#
 [SD]mediaset_extra,https://stream1.freetv.fun/a2014cab021033061f8d615387a32fc37e3bc83774c766b43e1a0d388ec2ebe6.m3u8
 [BD]mega,https://stream1.freetv.fun/4db9d5191b4d494faf3ef6a789045ca2e033d6418ec2f27b54c637025ae4e025.m3u8
 [HD]mega,https://stream1.freetv.fun/93b10a9f8bb059a6aa97d8312c0d3733bdc0c9aa5f3ad62cff39ae4d0262a793.m3u8
-[BD]mturk_tv,https://stream1.freetv.fun/12a098ede825b8ede27905755765475fac5cd8a1f24b4f95804da0c7e9c0512c.m3u8
+[HD]mturk_tv,https://stream1.freetv.fun/12a098ede825b8ede27905755765475fac5cd8a1f24b4f95804da0c7e9c0512c.m3u8
 [BD]muz-tv,https://stream1.freetv.fun/eeb35ebfff298dfef8f708a2afa6dbc7e50ffa6488652f28e7366645ef26adfb.m3u8
 [BD]ndtv_india,https://stream1.freetv.fun/789de2bd504223a8146e5fcae7b894569c42ed06bf9377e72c061b60ed7133fa.m3u8
 [BD]nhk_world-japan,https://stream1.freetv.fun/bdf08dfe65b85ec10182b12a3917263dbf24bea998a8ec3118a4c7112b92f065.m3u8
-[BD]nickelodeon,https://stream1.freetv.fun/9148fbb8458c5ba9dc0305e00184f983f3f4af611918cfbb4547a173f7a7f671.m3u8
+[BD]nickelodeon,https://stream1.freetv.fun/603572018a11b6a4829f4f03e563ff9c4e34b3b66a1b8e3f663dd62f12873307.m3u8
 [BD]oman_tv,https://stream1.freetv.fun/48b868ce2e2d9e5d49970ebcae169174f461d73824e0ff7709f439ed676bd283.m3u8
-[BD]on_style_tv,https://stream1.freetv.fun/09dfd47bad388d5411aed76f9d9c62a1b5bc5d5f62ee2eb09915fcf2a138fb4e.m3u8
+[HD]on4_tv,https://stream1.freetv.fun/5416f3a7d1c1c86b89c38d4f9ab18af9beb2853a71d93647769c64e63d207375.m3u8
 [BD]on_vie_dramas,https://stream1.freetv.fun/a4abcb3bbf32ebc4d6e96cdf290ff39b954ddd9f5f2479ffbb0c28e0bc203163.m3u8
 [BD]osn_movies_hollywood,https://stream1.freetv.fun/44b3269516d013c7a6488c24062ed8fcb9578e8398f0ffd309efbe1f85daa42c.m3u8
+[HD]paighan_tv,https://stream1.freetv.fun/9d7110c129532298bd3942a298bc9d57274cf4f439427e3f06c0d0517ae43d2a.m3u8
 [BD]republic_tv,https://stream1.freetv.fun/55d646ee1bcff3b7edd11c360d7d499e1d624ecfff4894f2159e1002c7fa03d0.m3u8
 [BD]paramount_network,https://stream1.freetv.fun/b7b0986df1f583f8df024d673563fd7582e2ad2c3934157a3cf2c0a8a263cfad.m3u8
 [HD]paris_premiere,https://stream1.freetv.fun/a90bc9b78dda954ba6f1ac14abb803271530e03fd2859b439ebed373dfc67ad8.m3u8
@@ -303,6 +316,7 @@ Generic,#genre#
 [BD]rai_2,https://stream1.freetv.fun/061a0d5d9207176a3a97dff25e6f5deec59a1203d4f3584bd068681695b70a82.m3u8
 [BD]rede_brasil,https://stream1.freetv.fun/1331f339ee1952cc60c568c10c7b956a1157fcb47095baa0e119005b4b1aca72.m3u8
 [HD]rede_vida,https://stream1.freetv.fun/07b15aa27f99df95f53d81a24c7bad9222330c44d04fcc171212ffb7e9c0623c.m3u8
+[BD]rei_tv,https://stream1.freetv.fun/a280154cb924a1ef953c22b13ec558dfacb04a9e8e2d230aea3498476f14bbe6.m3u8
 [HD]folklore_tv,https://stream1.freetv.fun/98c53bd59bc155d0fac8237f383bddf9815371d239302047e61be96841044d7f.m3u8
 [VGA]sfera-tv,https://stream1.freetv.fun/2cd8b1e28365f940c37ef67cdfc1806f40578535c7aceab1b7c0804c961d8b66.m3u8
 [HD]science_vie_tv,https://stream1.freetv.fun/e0d15ef9af29893b9baeea95feb70391e3278ccf8843715c5b1120f48f0fb358.m3u8
@@ -339,7 +353,7 @@ Generic,#genre#
 [BD]unu_tv,https://stream1.freetv.fun/8438205ecbd9a531470693b20462f814774c73b3b9745813ec21e9e6ed5c75f4.m3u8
 [BD]channel_4,https://stream1.freetv.fun/01eb8ea4dfc9aef0b1e7f7b16f11b0e98d9eb1f437909460871f07044407a065.m3u8
 [HD]vtv,https://stream1.freetv.fun/db2cacd0bda4cfd16dc8f4c1ff1aef563697bf27c4bc23776393b0bf1904ff3c.m3u8
-[SD]zdf,https://stream1.freetv.fun/630b5f82ccb4208e34f0f215518fcf2a4e4096e6fb7a07718b87bc3ecf6a820c.m3u8
+[HD]zdf,https://stream1.freetv.fun/87ed8c3f77e4bab608f681f6e81f0c01cdd57750511ed85c9f668fadec951f1d.m3u8
 [BD]atv,https://stream1.freetv.fun/150c9c55bbe83a42fb0a850ccd2c90b18a4cbc7a42f6b0eb52b09ed4509f3536.m3u8
 [SD]food_food,https://stream1.freetv.fun/9265a4ef4fe5063f65af2721ff9d28f267fb03e2809c788606c9417ac7aed881.m3u8
 [HD]tvr_1,https://stream1.freetv.fun/35f6b681b22edca041467bf02f6555792d68df0a93c4626b497ac5cf954a2773.m3u8
@@ -347,7 +361,7 @@ Generic,#genre#
 [HD]内江科教生活,https://stream1.freetv.fun/69d200fb9259c32355dbc3bddea43915a3fd6ae3b4c1ae7fe98a98060e2ad797.m3u8
 [VGA]内江综合,https://stream1.freetv.fun/acdb0c67bd1e814d27ae5f8d31376a50f348b0a028df08c99c1496fea63f3cb5.m3u8
 [BD]内蒙古卫视,https://stream1.freetv.fun/1e5dc1f802d7775ea9cde7b7b874b914365797c6718c5e95448aa26648e136e6.m3u8
-[HD]北京卫视,https://stream1.freetv.fun/217f4f75f9a74bf1809629bcbb3fa197c1ba1b4ba529514de80cde5171e972a0.m3u8
+[BD]北京卫视,https://stream1.freetv.fun/217f4f75f9a74bf1809629bcbb3fa197c1ba1b4ba529514de80cde5171e972a0.m3u8
 [BD]广州南国都市,https://stream1.freetv.fun/6270de04948770700f5901f847ec357c046c90cfa35ab11f3f41d083c59f6527.m3u8
 [HD]吉林生活,https://stream1.freetv.fun/a271b02d92c34f992634fce93db0f6b20e08356a63800b72273f60eaea156c72.m3u8
 [BD]吉林卫视,https://stream1.freetv.fun/657b3cc8f2106d0e0b52d0bc7f0e15db544b37b3e86bf5f486f351b9db61fa2e.m3u8
@@ -356,7 +370,7 @@ Generic,#genre#
 [BD]大湾区卫视高清,https://stream1.freetv.fun/338d696897a91a15c5bf4459bfa02176bc294acc01d228795feb5c440a29398a.ctv
 [BD]天津卫视,https://stream1.freetv.fun/12bd529a4a4c275fc29906844719e95cac5107e284e27b33671bcf2f3c0a0ee6.m3u8
 [BD]安徽卫视,https://stream1.freetv.fun/aa9b31c1dbeffb511830532e0b8f1413b48dd2c61e59e843d19ba9fc3a073241.m3u8
-[BD]山东卫视,https://stream1.freetv.fun/3b97ca6daa3a8451a385b7db783b1c5622e979ec500532a2ff7145e99e78fab5.m3u8
+[HD]山东卫视,https://stream1.freetv.fun/3b97ca6daa3a8451a385b7db783b1c5622e979ec500532a2ff7145e99e78fab5.m3u8
 [HD]山西卫视,https://stream1.freetv.fun/2f538e8c3c3dc60b99799fb3331f5f05b5a9c3c574544b4178a57a7de78f6884.ctv
 [SD]厦门卫视,https://stream1.freetv.fun/a927444efa3d55d3d42d4d80fc9dd565caeae93fe0328d6e078367c2120df3d4.m3u8
 [HD]广州综合,https://stream1.freetv.fun/91ae862b8b3ce7a58fb837900e84984ae323afa312699797c3eb21ac4ff060df.m3u8
@@ -371,7 +385,7 @@ Generic,#genre#
 [SD]新疆卫视,https://stream1.freetv.fun/345c53fbea8456cd1cc4c91283ea05745ba501069d006845745d9bf453f1ab53.m3u8
 [BD]晋城公共,https://stream1.freetv.fun/906138969e04bb17662c36afe229862daf7f6d4f21e727ef3f9c2e6647a82435.m3u8
 [BD]东南卫视,https://stream1.freetv.fun/12cc275a53b0651fdf3fb0c2e9a8bdf5a3eb47d2470edf05da5d0e5d86681f23.m3u8
-[HD]东方卫视,https://stream1.freetv.fun/83c3a916916d31715425b6e333fa1bc61dd7401ec2e546e2e62e0dacdeac543a.m3u8
+[BD]东方卫视,https://stream1.freetv.fun/83c3a916916d31715425b6e333fa1bc61dd7401ec2e546e2e62e0dacdeac543a.m3u8
 [HD]东莞综合,https://stream1.freetv.fun/d8e73ca102368276e14bb06176fea0d69be787f785677be0e005362b3467d3c4.m3u8
 [BD]汕尾综合高清,https://stream1.freetv.fun/e3905cb2593484e8d8a885fc0716665c94255a5c6c28ee9fdfde177514989ab7.ctv
 [BD]汕头生活高清,https://stream1.freetv.fun/1b226b23c10664a0d2dd5ebfbdab9a66f03ba2bd688692b1ff7a1c27082089b4.ctv
@@ -379,7 +393,7 @@ Generic,#genre#
 [BD]江苏卫视,https://stream1.freetv.fun/f1b9c03bc28584fffeb40229e136d1fd81ca13091647867411de131eb3f8962a.m3u8
 [BD]江西卫视,https://stream1.freetv.fun/bc4d49bde015fc24aafb924423536d9ec2f09ad3d55313e4a482ba85ae48b175.m3u8
 [BD]河北卫视,https://stream1.freetv.fun/e8ce72af0be8d31919c9bbcf99a5aa8ce037ffbefb5d47a2811e2011204b2b28.m3u8
-[BD]河南卫视,https://stream1.freetv.fun/7331faf4032e9de329e2c041cd9fa6f95fad0683ef1937a7bbbb76322856b9eb.ctv
+[HD]河南卫视,https://stream1.freetv.fun/7331faf4032e9de329e2c041cd9fa6f95fad0683ef1937a7bbbb76322856b9eb.ctv
 [HD]浙江国际,https://stream1.freetv.fun/85946246ab7fd0c04a997e854c5a6a90f9f74f0fec769c6bfb77a60526c6d729.m3u8
 [BD]浙江民生休闲,https://stream1.freetv.fun/368f34b56ab82436c93ce42c6b7e187c31f260857d1e13b5f9982cccccf31330.m3u8
 [BD]浙江经济生活,https://stream1.freetv.fun/53721683df088f6fad64cf44396dcdcc2f3ac79a32e9a6447b6f99356a5fbff0.m3u8
@@ -389,10 +403,10 @@ Generic,#genre#
 [BD]海峡卫视,https://stream1.freetv.fun/283c378b9d0b9cb419af9f6f0457c33b9cbe812f05667efd35102e4f957c144e.ctv
 [BD]深圳卫视,https://stream1.freetv.fun/e194e3ce356d2158d336b3f91c210a2b945dc64bca802cd640e20c9075554c29.m3u8
 [BD]湖北卫视,https://stream1.freetv.fun/f159656e972aa17ba9ff4e974713a0f92b152108582d298455b0bed215d2427b.m3u8
-[VGA]湖南国际,https://stream1.freetv.fun/eec6457ce2eb20614cd18dc6c748207845eabaefe9769e490336f28808f0acab.m3u8
+[VGA]湖南国际,https://stream1.freetv.fun/aedb6c5e0c4b3c81c4778fbb481c2660e5a8b0b7de98f883328d36df7cec3691.m3u8
 [VGA]湖南经视,https://stream1.freetv.fun/1d2b4b06eef3abc6c1b98a0138deb14125490cc43e502454d6689fba490232fd.m3u8
-[HD]湖南卫视,https://stream1.freetv.fun/68232f771e5e64ddcaf9a038ebb1aa747c384d46ab1f33fa5be113e6d0c6d298.m3u8
-[VGA]湖南都市,https://stream1.freetv.fun/56af43b91125ec776ca962b3772a9fa60f6941c7e4889436fc1dedd2072df018.m3u8
+[BD]湖南卫视,https://stream1.freetv.fun/68232f771e5e64ddcaf9a038ebb1aa747c384d46ab1f33fa5be113e6d0c6d298.m3u8
+[VGA]湖南都市,https://stream1.freetv.fun/fb92018fa9d84f506e15b161b2e8ff5320f204872aee246642a2d8967b790892.m3u8
 [BD]潮州综合高清,https://stream1.freetv.fun/b89645829cac90dd29cf3ed26eac1e5f5b832770d15bd1cd293c55c4692c5f92.ctv
 [SD]甘肃卫视,https://stream1.freetv.fun/f11146c2006e7910b9afafb28d2862756fb9da148e957c0d32c92e8714b57f5c.m3u8
 [BD]翡翠,https://stream1.freetv.fun/ad698c68f995a760534e836438ea8e8bc65abf16cd0ed1d6b8e005cd9b90913c.m3u8
@@ -401,9 +415,9 @@ Generic,#genre#
 [HD]农林卫视,https://stream1.freetv.fun/e47fd4e347516c25f3fdd35a6077b4b177ae294b639cce2dc834d6992678717f.ctv
 [BD]辽宁卫视,https://stream1.freetv.fun/b2bebbb6d53b62ec21c3dca43f81123f14218a573e3986c8d65755142700cba7.m3u8
 [HD]邢台综合,https://stream1.freetv.fun/22a727200d94fded7d5071e1fa312eea44c9131f2597e7bf0e6fafbef44071b9.m3u8
-[BD]重庆卫视,https://stream1.freetv.fun/2af0c7392453c9de383e05a4ae3af9a959fb2ed1172733a27f7b5286bd6be067.ctv
+[HD]重庆卫视,https://stream1.freetv.fun/2af0c7392453c9de383e05a4ae3af9a959fb2ed1172733a27f7b5286bd6be067.ctv
 [SD]长春双阳综合,https://stream1.freetv.fun/a432d72c4736270bad647499420a3fbffef515044f96f2be844c2266b49fe7b5.m3u8
-[VGA]陕西卫视,https://stream1.freetv.fun/eb1d7157459fe4c37bbfad23252b85ab628f4e3d14d81aea7b4a014d2658ae41.ctv
+[BD]陕西卫视,https://stream1.freetv.fun/eb1d7157459fe4c37bbfad23252b85ab628f4e3d14d81aea7b4a014d2658ae41.ctv
 [BD]凤凰卫视,https://stream1.freetv.fun/794295d21fae9a359c65cf013c58d9f782a2b52d8d15aa7f3981a7b894d9815f.m3u8
 [HD]凤凰中文,https://stream1.freetv.fun/e0c859ca201f3d03836f51e08e68b5d21c2f94462c3bc7686058368b63bb6deb.ctv
 [HD]凤凰香港,https://stream1.freetv.fun/1d0cd71c154df6f70ed3dbf11b59922a12c9ad1ec4f8f1913fdcc17065a24041.ctv
@@ -411,6 +425,7 @@ Generic,#genre#
 
 Other,#genre#
 [SD]tv_100,https://stream1.freetv.fun/70108a8beca56a22e2b44b517c0e9f1ffaf719986804403af1e2124e53b20f4f.m3u8
+[HD]altas_tv,https://stream1.freetv.fun/e1c8abbaa8b41ad241e8193b7e4fe46afc0d67d8eb3bb34e71b407635d01f079.m3u8
 [SD]an_giang_tv_1,https://stream1.freetv.fun/10790a0c25bb246825ffc147533a74fde0e80388f80c47a620530def1597e2d4.m3u8
 [HD]tvs,https://stream1.freetv.fun/b2f5e3437bddb0e2626e49de3603da664e092c44a41bdde22afa493c12593ce1.m3u8
 [HD]atlanta_channel,https://stream1.freetv.fun/864ce9116d79b1ffd5be009e13f16e0453a14691a4cac252f109af8c42106c5d.m3u8
@@ -422,7 +437,7 @@ Other,#genre#
 [BD]ctv,https://stream1.freetv.fun/5b5ef7e7ff3331ee85e5d629e29d7c118f9d4a1e6f59ceae894682f58978f181.m3u8
 [SD]canale_5,https://stream1.freetv.fun/f3f7629c96bdd348dd45002d3a64a4d583f721e22bfc1dc6ce3cee53c6b938d9.m3u8
 [BD]channel_9,https://stream1.freetv.fun/0f3e97930ae961dea806e67aa2d19a97fd1c00f772e337c055f50cb97d5fb17c.m3u8
-[BD]cinema_1,https://stream1.freetv.fun/8c7015b12896fcaeebdb6bf846aa88120ac0dafa4b283f495fda756cdbffaff5.m3u8
+[SD]cinema_1,https://stream1.freetv.fun/8c7015b12896fcaeebdb6bf846aa88120ac0dafa4b283f495fda756cdbffaff5.m3u8
 [SD]cinema_2,https://stream1.freetv.fun/4b29307154ec4119f09bbbe0564af70f7bdf9f6ce3a487a7ffd73783fde8b019.m3u8
 [HD]english_club_tv,https://stream1.freetv.fun/891a9ed501c0b515e456df74f6a552d6fc637b5ccc86bae0c02df7f87300e75d.m3u8
 [BD]food_network,https://stream1.freetv.fun/5889e7999bbd5762c39dcf896c8fb7ec08b5892e0d5db3c75a85151d0154e925.m3u8
@@ -434,7 +449,6 @@ Other,#genre#
 [BD]ahora_tv,https://stream1.freetv.fun/e7b3a807697b9d272f1a3a01c6836a18e1e0b444a0b3c94887c7b11c7c5ea09f.m3u8
 [BD]mpira_tv,https://stream1.freetv.fun/0543d2efc1d5b62f511cbf9fbfd2e72905b4624dcf7e9f5ae18a9c1382f984d4.m3u8
 [BD]mir,https://stream1.freetv.fun/4b62d3bd79e4434884b4d2d3fc0fc675867966db30c65e2d2861858d16ced42d.m3u8
-[BD]net_tv,https://stream1.freetv.fun/2f798d6ab8f4b9c31de1bc422f1752e080fe16148a38b98200df003ddd725641.m3u8
 [SD]noor_tv,https://stream1.freetv.fun/976d779e6c35d8aa5d1879d622811a9779a041f799d0c8092cfac0f91e2ff791.m3u8
 [BD]rtv_noord,https://stream1.freetv.fun/2995048e3bbadcfabda4e142bdc1e04d5a115587f34e7d85d25854b8bc1b522d.m3u8
 [BD]nova,https://stream1.freetv.fun/9d880d554e694cfdf6d947cfa2021251aba449dd9f2f7ca530f5f02f03995a85.ctv
@@ -496,14 +510,15 @@ News,#genre#
 [BD]al_jazeera_mubasher,https://stream1.freetv.fun/f11f286ff1ad0b4432a4cd14c5ae329cbfd7785f6cf938dda66f3b9a02fda8a9.m3u8
 [VGA]al_maghribia,https://stream1.freetv.fun/c45ca6eb0645acb7f25ec5d337374a2fed8628f571c4e1e7dc9a482fbbf9f792.ctv
 [BD]hindi_khabar,https://stream1.freetv.fun/5166644fdbdf3c7c9cb656e0ef74dce76cc59962534355d6b69421914f07d7e3.m3u8
-[HD]antena_sur,https://stream1.freetv.fun/fc7f9f61e79b8f382545eb3a8b28f6768902c800f0aeba363721f1afe1bcfa1b.m3u8
+[VGA]antena_sur,https://stream1.freetv.fun/fc7f9f61e79b8f382545eb3a8b28f6768902c800f0aeba363721f1afe1bcfa1b.m3u8
 [VGA]argus_news,https://stream1.freetv.fun/e5b85fb80524061b24c45475894682500bc823180395c6a8f61b3c3851699e3a.m3u8
 [HD]bayon_tv,https://stream1.freetv.fun/d2bdc3d0925e5b38115c2181e5f59d5cc4c457ca10eb761291bb6d1b96a7df28.m3u8
 [BD]bbc_news,https://stream1.freetv.fun/f3e59d366fff6f203ed0b4c488059b5f483b6a295170fb83dfebad034b2d4d2f.ctv
 [BD]btl_tv,https://stream1.freetv.fun/6c8ea86dec04bb53233b38373d6e744d4d41e297abeabcc9603747333abf24d8.m3u8
 [HD]btv_news,https://stream1.freetv.fun/dc3429df97a031e114da4f3e8ed29eeffd15e4831845cc14c14284d319b3c6ab.m3u8
-[BD]band_rs,https://stream1.freetv.fun/e255db862c4c433980813f3638c6fe8c49a929c504ee541ce10619badbffa98b.m3u8
+[HD]band_rs,https://stream1.freetv.fun/e255db862c4c433980813f3638c6fe8c49a929c504ee541ce10619badbffa98b.m3u8
 [BD]bergamo_tv,https://stream1.freetv.fun/239865eb44f2ac54627025e83a852da8a3296a2aaa7820876e726e1e9ac6e901.m3u8
+[HD]bloomberg_ht,https://stream1.freetv.fun/a6654b13d58ec22c384d7356d30798eb44be8ad2567224138f1e6d26005b8b58.m3u8
 [HD]bloomberg_tv,https://stream1.freetv.fun/c072eb9b3329938c3d1520c12e622e7d79000fd9b92c7478969f032e294e00cd.m3u8
 [SD]kapital_tv,https://stream1.freetv.fun/58e18ce0e0d767da599b42722a5d98dfba8b3bd9b374b490baf4f480431603df.m3u8
 [HD]cctv-1hd,https://stream1.freetv.fun/d61aa6b7302b43c9b1a30ebe8f085d7e892f6982c299c9f0d4e6eceec35396e2.m3u8
@@ -586,7 +601,7 @@ News,#genre#
 [BD]wbc_tv,https://stream1.freetv.fun/a2f14f91b4350c00cb4198293d1ea3de99304d56a775d5d1f2dce496c5260ce0.m3u8
 [HD]weathernation,https://stream1.freetv.fun/65ebff51652c5dfb3b68aa39ee97cf49154b8f6581b3cbf5bdfe29e152d1a1f2.m3u8
 [VGA]el_tv,https://stream1.freetv.fun/48dc4f7ee8c05c74b3f0ca417e6057051cc531d98d1d50c36b01ed79fd5955df.m3u8
-[HD]inews,https://stream1.freetv.fun/9d67d792ede24df4f88135a9737a5059fb057678c5fda2950def48cc78d37ead.m3u8
+[BD]inews,https://stream1.freetv.fun/9d67d792ede24df4f88135a9737a5059fb057678c5fda2950def48cc78d37ead.m3u8
 [BD]rt_news,https://stream1.freetv.fun/286fc5fe7b5733d1a1786f6aa8b24a69323b1ae86e1c451e09c7bae13353017f.m3u8
 [BD]zagros_tv,https://stream1.freetv.fun/8c4d13ae0e704a84b597c634d6489d55ba366cbe595079270710a3bf679518a9.m3u8
 [HD]上海新闻综合,https://stream1.freetv.fun/0903edb20a77a6dca6936c36d9e303dcd6d3d9a5f4595dc624393f7260694661.ctv
@@ -603,7 +618,7 @@ News,#genre#
 [VGA]寰宇新闻,https://stream1.freetv.fun/cc3ac399d86099e5a3206d38ac3738ad97285b606895947d3786fbcd544081fd.ctv
 [HD]广州新闻,https://stream1.freetv.fun/ed61829ac0bb1a28d5b4b48fc44b922c449965f788f0366b085dbe80185d915b.m3u8
 [BD]经济科教,https://stream1.freetv.fun/3c6e59483c61896b165c14db622aedd9fcde64062eb599c8acb76d34225db77f.m3u8
-[VGA]广东新闻,https://stream1.freetv.fun/2024dc9d8ccfdb5fb2225f051ad63efdc9584be1740a701f0c43a256f0cf4039.m3u8
+[HD]广东新闻,https://stream1.freetv.fun/2024dc9d8ccfdb5fb2225f051ad63efdc9584be1740a701f0c43a256f0cf4039.m3u8
 [BD]揭阳综合高清,https://stream1.freetv.fun/ab05c5cfcdbcde8cd1e9fb69c51f729ebd1d38aaaeaa04355ca603caf2581a53.ctv
 [BD]晋城新闻,https://stream1.freetv.fun/da893d9b0113218f080fe13e82cae10b9502c0be8f3ca470983cc8b1722f8558.m3u8
 [BD]东森新闻,https://stream1.freetv.fun/fbddd0f7de0ea1e76a144531aae0a84fe026e73da6d081e496f4260d1d6b007a.ctv
@@ -619,7 +634,7 @@ News,#genre#
 [HD]无线新闻,https://stream1.freetv.fun/afb8519f6f276c74e63a0b8ee0454563e51a306ab426f5cff8d31283c9202743.ctv
 [BD]荆门新闻综合,https://stream1.freetv.fun/93151160c381a034f6cf7e560a6fa981282baea3f54a177ee39ec6c5222f5f01.m3u8
 [SD]江夏新闻综合,https://stream1.freetv.fun/b721fd17d5166827b490ce21270dce5dd9736ae6e5fc2b5795c609252f252d01.m3u8
-[VGA]长沙新闻,https://stream1.freetv.fun/aa8700c379cf79e4c6925a841198566bc104ab7497744d9e10944c2fead8721b.m3u8
+[VGA]长沙新闻,https://stream1.freetv.fun/b3a879d4107185f9d853b136307de8dafcd8934abab2e825db4bcb8903a8aa46.m3u8
 [HD]云南都市,https://stream1.freetv.fun/c7f89783268c13760aff864a0e464360ea9335ac3ef8a5ef52a354d7fd305ef2.m3u8
 [BD]非凡新闻,https://stream1.freetv.fun/a74cfddea020652e0f056eabc4a5848a698277ba87ad5da3079a3f827812ae18.ctv
 [BD]凤凰资讯,https://stream1.freetv.fun/320c213f4bb29b607f6c659b2a94918fc7f922c996ede3738fdff2ab9bd90217.ctv
@@ -633,11 +648,12 @@ Sports,#genre#
 [BD]sport_2,https://stream1.freetv.fun/8245b797b6262b8bf0503a85db0b08e4d1cb02a38b1377bdc5ae74e15b0f1958.m3u8
 [BD]alkass_one,https://stream1.freetv.fun/90e0148fae5029828567da30f54bb6fecde7e09030e4c760950cdcddf1410ea6.m3u8
 [BD]alkass_ten,https://stream1.freetv.fun/de97e44df9681ddc7fb8dbb4cbe145884d31f7f4e5269dca61551ae4d742b0d3.m3u8
-[HD]Astro_Arena_Bola_@tv,https://stream1.freetv.fun/1259e27410391052d57f5d0247e3f1cb2babcf19b330b01a4fdedc8882b52d49.ctv
-[BD]Astro_Badminton_@tv,https://stream1.freetv.fun/332f263d2cda008a096dc6e37c17d195e8297e2b5379f3a5fff38165abb929b7.ctv
+[SD]Astro_Arena_Bola_@tv,https://stream1.freetv.fun/1259e27410391052d57f5d0247e3f1cb2babcf19b330b01a4fdedc8882b52d49.ctv
+[HD]Astro_Badminton_@tv,https://stream1.freetv.fun/332f263d2cda008a096dc6e37c17d195e8297e2b5379f3a5fff38165abb929b7.ctv
 [BD]astro_cricket,https://stream1.freetv.fun/5a27af26e999dc90cb9f70e8f9b7427f9212f50738fd9686a34767b13ad229ab.m3u8
 [BD]Astro_Football_@tv,https://stream1.freetv.fun/561bc26d5c5fd8cb1026e8b792c23e8ea0f25d6c0dc4aea08784b4da74489605.ctv
 [HD]automoto_la_chaine,https://stream1.freetv.fun/7c4dd88895795ded13759a8ab54c2ef8bb2d22547cd2ec19f6442f9c3189d445.m3u8
+[BD]bahrain_tv,https://stream1.freetv.fun/6c9b505ce7d2ca97a767e8cca3351b49a57f31432467904cad53d752192efa27.m3u8
 [HD]band_sports,https://stream1.freetv.fun/e0e8c87e82f5cfa621c81241f69627d965e0f92a98a94982ed83d909a2e81ac7.m3u8
 [BD]bein_sports_1,https://stream1.freetv.fun/b11eaab179c23bd8322ca888a43b3822d52073f49d730a12c52cdf5be94257cf.m3u8
 [BD]bein_sports_xtra_2,https://stream1.freetv.fun/54661db5d391a820c2c4fd5b35f961a83adca2b30098cbd66d82e441fa5b8932.m3u8
@@ -648,7 +664,7 @@ Sports,#genre#
 [BD]bein_sports_news,https://stream1.freetv.fun/193d9fc56f53143ee6f83d210bee6bfc6629b82b3188c60bb6ce90d154ad406a.m3u8
 [BD]sport1,https://stream1.freetv.fun/7d04b22e9845883d2d7df312ad88865dc20860455d83abf53e733d2fe57ac9d6.m3u8
 [BD]canal_11,https://stream1.freetv.fun/b77abf18197637b10310e0f778611f6a900a894809795ef5f9ba8d2385d1d0f7.m3u8
-[BD]cctv-16hd,https://stream1.freetv.fun/010660f8b3a2b00ac51eb0100b97218787dff2cb3f01d1bbe57e254d609e7c0b.m3u8
+[HD]cctv-16hd,https://stream1.freetv.fun/010660f8b3a2b00ac51eb0100b97218787dff2cb3f01d1bbe57e254d609e7c0b.m3u8
 [BD]cctv5,https://stream1.freetv.fun/8ca3e123a0d74e87f21a305af77f712600ac07ae33200d2c5c017f8d01751f36.m3u8
 [BD]cctv5,https://stream1.freetv.fun/7ceda5af3276d76ec3860488f18d6c371c1078d7f4acb77660ed3c167c729921.m3u8
 [BD]cctv5_plus,https://stream1.freetv.fun/307cd85c74b975219efe568ba329232587e9296f1ed29772d494179210b4ce08.m3u8
@@ -672,11 +688,13 @@ Sports,#genre#
 [SD]x_sports_1,https://stream1.freetv.fun/dcf140b8d591be347ab836247a7c5cd3ae1aac04c33623ab60bf281e1ce06207.m3u8
 [HD]golf_channel,https://stream1.freetv.fun/863730c846f263610dfe5db96af0791a706761c298e5d80c076bd9a8c34ced6c.m3u8
 [HD]itv,https://stream1.freetv.fun/42d7ca8a618190baad2f81354aa6b48d92856e816eed2d00c1edbb9a95c965f7.m3u8
+[HD]itv4,https://stream1.freetv.fun/0655a7a5b344b6ca8f233b9b3f64b6d5f6b50dd5a0a314a13098a696dee2a50a.m3u8
 [BD]russia-1_plus_7,https://stream1.freetv.fun/40e21efc600c0f7d1cf8a017b953dcdeb3b10fada6b6012156ccceb02cd38520.m3u8
 [HD]n_sports,https://stream1.freetv.fun/e25798655b395c7d19cb30b2646559eb7602ca437234a2065209af99c33e623b.m3u8
-[BD]ksa_sports_3,https://stream1.freetv.fun/125536571d21e4e8fbbc2457cc8296de72c9abfbe062668cba29c4b0f8dc4c7f.m3u8
+[BD]ksa_sports_2,https://stream1.freetv.fun/e1c71597bcfa9f95d419f52177aeedd95084af9803287fd8f27662833ec8e592.m3u8
 [BD]motorvision,https://stream1.freetv.fun/335f99bec80f8c3bad56208c543b0cf29df67100f2765acdd0ff8a94694ba22e.m3u8
 [HD]itv_deportes,https://stream1.freetv.fun/8d8ff9b47a3a5bd01ad5ad1718ed23e53700e4da760c7d55b41dc225099c82fe.m3u8
+[VGA]movistar_deportes,https://stream1.freetv.fun/b05b7e7ed9ecc136bf871afee838b04b26aa8fb460d08822e02b3832ac76eaa2.m3u8
 [HD]nbt,https://stream1.freetv.fun/78325c1e8dc1d0aedfe77ce98f1fc55b2c14c4610bb5dd3f802c2aa5ce14c998.m3u8
 [BD]南方卫视,https://stream1.freetv.fun/069c724c7c324d17825fcf8ee532b261de3aef322120d44ac80cdf96a891c8a9.m3u8
 [BD]russia-k,https://stream1.freetv.fun/3d501e8539a2575152c7b813c2a3a9b8ee3d09886291e90b6f92b74eb2023506.m3u8
@@ -696,7 +714,6 @@ Sports,#genre#
 [BD]osječka_televizija,https://stream1.freetv.fun/446e0976970a90e581067ae1604b88f7b7439a6fc264ded46a0ed44c99d39627.m3u8
 [BD]tigo_sports,https://stream1.freetv.fun/2a144f91ae00541fea3674b4a54a5eb17796a5aa272f11e13a098ac3cb3fdf93.m3u8
 [BD]tnt_2,https://stream1.freetv.fun/a465f1405b0a1e9565b3a050f35988da09e67cfec5964c5066a629622666ca8b.m3u8
-[HD]tvmax,https://stream1.freetv.fun/3eb66ad1af023df78707965bace30d4ec33a6b55f52fe1071b038f28a4275959.m3u8
 [BD]w-sport,https://stream1.freetv.fun/1055dae6ba8eee94692dcb8dd200031d325f3fba53f6a04c89b8c29c8e2be3e9.m3u8
 [BD]5sport,https://stream1.freetv.fun/346bf4c0c03dd909fb74ebc5c546b8c4abaf76027d70e3882ef4a95cad7817fd.m3u8
 [BD]prime,https://stream1.freetv.fun/e6a2e56b74d1d5290d8219e1973f4b7b0bf1e85e98130a210eade1ede67360ef.m3u8
@@ -773,7 +790,8 @@ Kids,#genre#
 [BD]space_2,https://stream1.freetv.fun/0259b54ee33ed0abb575f12da6bff7d8b851aaea5723cf9026c8799c9a47e60e.m3u8
 [BD]tf1,https://stream1.freetv.fun/cd27f603cad0147bb88c8a5cbbd0c25cbc1008d3365d7726401b924bc5c2c471.m3u8
 [BD]toon_time,https://stream1.freetv.fun/80c2338a1421d0b3583bb2d48d899f7e9f48402c091c80c0b7777232b533492e.m3u8
-[BD]tv_zoom,https://stream1.freetv.fun/87f9f3af624b0371e4084d6f6eed0117dbeae0a8925cf7b2724e1db62ae7d964.m3u8
+[VGA]tooncast_brasil,https://stream1.freetv.fun/f5f8949f287fd8256d2de9ab405ee54d19ecd842ab2f71cf52e8edf09fa60083.m3u8
+[BD]zoomoo,https://stream1.freetv.fun/36b20e1802a97cdab1cf7d6e157e561cfc05f40fbd9671b4971c7e1900b58b8c.m3u8
 [BD]rtp,https://stream1.freetv.fun/b1bd8f8242335a5f8dc7c1157d1c4b0af1d6de9df62e77780282a26cfc8af8fe.m3u8
 [BD]cartoon_cartoons,https://stream1.freetv.fun/3c250ccfc77aaf9c87009ed1d61a3ef78a9d65ad326c0a222d2078be1674fbb0.m3u8
 [SD]优漫卡通,https://stream1.freetv.fun/3bda49a9b87833e1b55cceeda99a537ac38c2c0295598cf17c575a02e8459b0c.m3u8
@@ -782,7 +800,7 @@ Kids,#genre#
 [BD]广东少儿高清,https://stream1.freetv.fun/0a9adf8040861189e4fdc73c35c5ab91453a85d05d1c7f13f4faea36f6671840.ctv
 [HD]江西少儿家庭,https://stream1.freetv.fun/e96d8291fd582b22cd23c2fb27ef3544c0bea6408d44673f0e8f6afb21e068e9.m3u8
 [BD]浙江少儿,https://stream1.freetv.fun/35a0daa7713e9d18a65cc981f0cdafde70603f4435101f72eb74091d56981967.m3u8
-[SD]金鹰卡通,https://stream1.freetv.fun/d20d03fc60ad339d49e1d54e4379efc257a119c0a7ac7ab767e40d1823d7f89c.m3u8
+[VGA]金鹰卡通,https://stream1.freetv.fun/ed9479fae0bb879ac3e59c7480d35e1c0400c77f234e1c7b01ea2a84c2ec1246.m3u8
 [HD]龙华卡通,https://stream1.freetv.fun/512a77bff71f4c203fff00a82126bc85c1b2882fe8ef0c13e6d8099498e80dde.ctv
 
 Music,#genre#
@@ -800,12 +818,12 @@ Chile"_tvg-id=""_tvg-country="Chile"_tvg-language="Spanish"_tvg-logo="https://ep
 [HD]cctv-8k超高清,https://stream1.freetv.fun/05906e877c5f810d88781ba5fde9ae5a2cf8e00cfdee254673f6c2add3557130.m3u8
 [SD]cctv1,https://stream1.freetv.fun/4a250dafef7349ead704088bec3993f3cd3b2cdcb604f23bbf700da31434fa08.m3u8
 [BD]cctv12,https://stream1.freetv.fun/6f4520a649957c1068efd36c848b994de2752266a929a4f9a50dba84b9baf9b7.m3u8
-[HD]cctv-4中文国际,https://stream1.freetv.fun/eeac560cb2db13aa0ea2094ca16c2fde31ce7b721769652b927d23ff56e9dee4.m3u8
+[BD]cctv-4中文国际,https://stream1.freetv.fun/eeac560cb2db13aa0ea2094ca16c2fde31ce7b721769652b927d23ff56e9dee4.m3u8
 [BD]rt_en_français,https://stream1.freetv.fun/1d8901c7d5a17a912fb3e462330daaaa5c278b824be2d1447f029f9e002867d4.m3u8
 [HD]内江科教生活,https://stream1.freetv.fun/69d200fb9259c32355dbc3bddea43915a3fd6ae3b4c1ae7fe98a98060e2ad797.m3u8
 [VGA]内江综合,https://stream1.freetv.fun/acdb0c67bd1e814d27ae5f8d31376a50f348b0a028df08c99c1496fea63f3cb5.m3u8
 [BD]内蒙古卫视,https://stream1.freetv.fun/1e5dc1f802d7775ea9cde7b7b874b914365797c6718c5e95448aa26648e136e6.m3u8
-[HD]北京卫视,https://stream1.freetv.fun/217f4f75f9a74bf1809629bcbb3fa197c1ba1b4ba529514de80cde5171e972a0.m3u8
+[BD]北京卫视,https://stream1.freetv.fun/217f4f75f9a74bf1809629bcbb3fa197c1ba1b4ba529514de80cde5171e972a0.m3u8
 [BD]广州南国都市,https://stream1.freetv.fun/6270de04948770700f5901f847ec357c046c90cfa35ab11f3f41d083c59f6527.m3u8
 [HD]吉林生活,https://stream1.freetv.fun/a271b02d92c34f992634fce93db0f6b20e08356a63800b72273f60eaea156c72.m3u8
 [BD]吉林卫视,https://stream1.freetv.fun/657b3cc8f2106d0e0b52d0bc7f0e15db544b37b3e86bf5f486f351b9db61fa2e.m3u8
@@ -829,7 +847,7 @@ Chile"_tvg-id=""_tvg-country="Chile"_tvg-language="Spanish"_tvg-logo="https://ep
 [SD]新疆卫视,https://stream1.freetv.fun/345c53fbea8456cd1cc4c91283ea05745ba501069d006845745d9bf453f1ab53.m3u8
 [BD]晋城公共,https://stream1.freetv.fun/906138969e04bb17662c36afe229862daf7f6d4f21e727ef3f9c2e6647a82435.m3u8
 [BD]东南卫视,https://stream1.freetv.fun/12cc275a53b0651fdf3fb0c2e9a8bdf5a3eb47d2470edf05da5d0e5d86681f23.m3u8
-[HD]东方卫视,https://stream1.freetv.fun/83c3a916916d31715425b6e333fa1bc61dd7401ec2e546e2e62e0dacdeac543a.m3u8
+[BD]东方卫视,https://stream1.freetv.fun/83c3a916916d31715425b6e333fa1bc61dd7401ec2e546e2e62e0dacdeac543a.m3u8
 [HD]东莞综合,https://stream1.freetv.fun/d8e73ca102368276e14bb06176fea0d69be787f785677be0e005362b3467d3c4.m3u8
 [BD]汕尾综合高清,https://stream1.freetv.fun/e3905cb2593484e8d8a885fc0716665c94255a5c6c28ee9fdfde177514989ab7.ctv
 [BD]汕头生活高清,https://stream1.freetv.fun/1b226b23c10664a0d2dd5ebfbdab9a66f03ba2bd688692b1ff7a1c27082089b4.ctv
@@ -837,7 +855,7 @@ Chile"_tvg-id=""_tvg-country="Chile"_tvg-language="Spanish"_tvg-logo="https://ep
 [BD]江苏卫视,https://stream1.freetv.fun/f1b9c03bc28584fffeb40229e136d1fd81ca13091647867411de131eb3f8962a.m3u8
 [BD]江西卫视,https://stream1.freetv.fun/bc4d49bde015fc24aafb924423536d9ec2f09ad3d55313e4a482ba85ae48b175.m3u8
 [BD]河北卫视,https://stream1.freetv.fun/e8ce72af0be8d31919c9bbcf99a5aa8ce037ffbefb5d47a2811e2011204b2b28.m3u8
-[BD]河南卫视,https://stream1.freetv.fun/7331faf4032e9de329e2c041cd9fa6f95fad0683ef1937a7bbbb76322856b9eb.ctv
+[HD]河南卫视,https://stream1.freetv.fun/7331faf4032e9de329e2c041cd9fa6f95fad0683ef1937a7bbbb76322856b9eb.ctv
 [HD]浙江国际,https://stream1.freetv.fun/85946246ab7fd0c04a997e854c5a6a90f9f74f0fec769c6bfb77a60526c6d729.m3u8
 [BD]浙江民生休闲,https://stream1.freetv.fun/368f34b56ab82436c93ce42c6b7e187c31f260857d1e13b5f9982cccccf31330.m3u8
 [BD]浙江经济生活,https://stream1.freetv.fun/53721683df088f6fad64cf44396dcdcc2f3ac79a32e9a6447b6f99356a5fbff0.m3u8
@@ -847,10 +865,10 @@ Chile"_tvg-id=""_tvg-country="Chile"_tvg-language="Spanish"_tvg-logo="https://ep
 [BD]海峡卫视,https://stream1.freetv.fun/283c378b9d0b9cb419af9f6f0457c33b9cbe812f05667efd35102e4f957c144e.ctv
 [BD]深圳卫视,https://stream1.freetv.fun/e194e3ce356d2158d336b3f91c210a2b945dc64bca802cd640e20c9075554c29.m3u8
 [BD]湖北卫视,https://stream1.freetv.fun/f159656e972aa17ba9ff4e974713a0f92b152108582d298455b0bed215d2427b.m3u8
-[VGA]湖南国际,https://stream1.freetv.fun/eec6457ce2eb20614cd18dc6c748207845eabaefe9769e490336f28808f0acab.m3u8
-[VGA]湖南经视,https://stream1.freetv.fun/1d2b4b06eef3abc6c1b98a0138deb14125490cc43e502454d6689fba490232fd.m3u8
-[HD]湖南卫视,https://stream1.freetv.fun/68232f771e5e64ddcaf9a038ebb1aa747c384d46ab1f33fa5be113e6d0c6d298.m3u8
-[VGA]湖南都市,https://stream1.freetv.fun/56af43b91125ec776ca962b3772a9fa60f6941c7e4889436fc1dedd2072df018.m3u8
+[VGA]湖南国际,https://stream1.freetv.fun/aedb6c5e0c4b3c81c4778fbb481c2660e5a8b0b7de98f883328d36df7cec3691.m3u8
+[VGA]湖南经视,https://stream1.freetv.fun/4dd300e8a9a3c0064ef77c12b02385cd32a4b208c4413105fd92359c1d75a4dd.m3u8
+[BD]湖南卫视,https://stream1.freetv.fun/68232f771e5e64ddcaf9a038ebb1aa747c384d46ab1f33fa5be113e6d0c6d298.m3u8
+[VGA]湖南都市,https://stream1.freetv.fun/7d5a6e8711144cedf18acd946368b14aa3053001a17f4715e15cb8634776d971.m3u8
 [BD]潮州综合高清,https://stream1.freetv.fun/b89645829cac90dd29cf3ed26eac1e5f5b832770d15bd1cd293c55c4692c5f92.ctv
 [SD]甘肃卫视,https://stream1.freetv.fun/f11146c2006e7910b9afafb28d2862756fb9da148e957c0d32c92e8714b57f5c.m3u8
 [SD]西藏卫视,https://stream1.freetv.fun/0520182fdda930a14ef73fa2ed6221ba95c6ae2ddffa8c93f4b08562ea71c777.m3u8
@@ -858,23 +876,23 @@ Chile"_tvg-id=""_tvg-country="Chile"_tvg-language="Spanish"_tvg-logo="https://ep
 [HD]农林卫视,https://stream1.freetv.fun/e47fd4e347516c25f3fdd35a6077b4b177ae294b639cce2dc834d6992678717f.ctv
 [BD]辽宁卫视,https://stream1.freetv.fun/b2bebbb6d53b62ec21c3dca43f81123f14218a573e3986c8d65755142700cba7.m3u8
 [HD]邢台综合,https://stream1.freetv.fun/22a727200d94fded7d5071e1fa312eea44c9131f2597e7bf0e6fafbef44071b9.m3u8
-[BD]重庆卫视,https://stream1.freetv.fun/2af0c7392453c9de383e05a4ae3af9a959fb2ed1172733a27f7b5286bd6be067.ctv
+[HD]重庆卫视,https://stream1.freetv.fun/2af0c7392453c9de383e05a4ae3af9a959fb2ed1172733a27f7b5286bd6be067.ctv
 [SD]长春双阳综合,https://stream1.freetv.fun/a432d72c4736270bad647499420a3fbffef515044f96f2be844c2266b49fe7b5.m3u8
-[VGA]陕西卫视,https://stream1.freetv.fun/eb1d7157459fe4c37bbfad23252b85ab628f4e3d14d81aea7b4a014d2658ae41.ctv
+[BD]陕西卫视,https://stream1.freetv.fun/eb1d7157459fe4c37bbfad23252b85ab628f4e3d14d81aea7b4a014d2658ae41.ctv
 [BD]黑龙江卫视,https://stream1.freetv.fun/cfa2ed9d4f96d20f3dd2eb920e17de8ecd8482cfff2328d8cfdcaba050a03a4b.m3u8
 
 电影,#genre#
 [BD]cctv-11戏曲,https://stream1.freetv.fun/30d304ab7f1c2c8a609f96902e0346ae3e5b24d212d4fbcd20f7933bc45e6eb8.ctv
 [BD]cctv11,https://stream1.freetv.fun/9a37f4212eaa2f3bd423f5976c2b43ccb446de7f2c5b1102f20858cac869dd19.m3u8
-[HD]cctv-6hd,https://stream1.freetv.fun/552690b9478fb5a4c63090f7b4a791b9898481eb4f637dea1af4cc56150ba31d.m3u8
+[BD]cctv-6hd,https://stream1.freetv.fun/552690b9478fb5a4c63090f7b4a791b9898481eb4f637dea1af4cc56150ba31d.m3u8
 [BD]cctv8,https://stream1.freetv.fun/4bdb622b9323106fefcd68479b8ae140c393fc8a50e6fb82832591e9505f90f7.m3u8
-[HD]cctv-第一剧场,https://stream1.freetv.fun/62caf261ff5c23c742e464f4875e53eaff8f262cdd1ea1b612a6537163a32a7a.m3u8
-[HD]chc动作电影,https://stream1.freetv.fun/2522efdef1606bf100dc474e08eed75036e6f33bd62a47a54ddf6a00b79b0ce7.m3u8
+[BD]cctv-第一剧场,https://stream1.freetv.fun/62caf261ff5c23c742e464f4875e53eaff8f262cdd1ea1b612a6537163a32a7a.m3u8
+[BD]chc动作电影,https://stream1.freetv.fun/2522efdef1606bf100dc474e08eed75036e6f33bd62a47a54ddf6a00b79b0ce7.m3u8
 [BD]chc家庭影院,https://stream1.freetv.fun/7190c4b7871ed14335fec665c7ff14ebab77801737479b3fdafc4c6d908886ed.m3u8
 [BD]chc影迷电影,https://stream1.freetv.fun/e19f53c2ac2bb7cbd8a9efd6fab6690900c57cd2c8b45b9c910538be57f714d1.m3u8
 [VGA]哈尔滨影视,https://stream1.freetv.fun/b681acfb3d9cf5bc9d056d8513a6f1ef9ead223fe349f541e02a39edfabbd88a.m3u8
-[BD]广东影视,https://stream1.freetv.fun/71e5da706bbb26461d666f16dfe819c08859461e705e79cb6ec7d5bf3642052e.ctv
-[VGA]湖南电视剧,https://stream1.freetv.fun/ebe632d9d3471cff9d57bb252f6f25bae72ee32655ecd9a7f1ed44ad4407d7a5.m3u8
+[VGA]广东影视,https://stream1.freetv.fun/71e5da706bbb26461d666f16dfe819c08859461e705e79cb6ec7d5bf3642052e.ctv
+[VGA]湖南电视剧,https://stream1.freetv.fun/04681be00a082456d4aa9991265615bd0818f38d2e042c22b8ad47b6e05c615b.m3u8
 
 其它,#genre#
 [HD]cctv-10hd,https://stream1.freetv.fun/5e04bf7ffbf2be0f645a7222e9310ff334c961e06b19436e79a45fd33f6ce70c.m3u8
@@ -909,7 +927,7 @@ Chile"_tvg-id=""_tvg-country="Chile"_tvg-language="Spanish"_tvg-logo="https://ep
 [VGA]衡阳新闻综合,https://stream1.freetv.fun/7736c570e160eec2b8924716990f4cbd7539a6f8bea13d7b83f2efe3d414962e.m3u8
 [HD]广州新闻,https://stream1.freetv.fun/ed61829ac0bb1a28d5b4b48fc44b922c449965f788f0366b085dbe80185d915b.m3u8
 [BD]经济科教,https://stream1.freetv.fun/3c6e59483c61896b165c14db622aedd9fcde64062eb599c8acb76d34225db77f.m3u8
-[VGA]广东新闻,https://stream1.freetv.fun/2024dc9d8ccfdb5fb2225f051ad63efdc9584be1740a701f0c43a256f0cf4039.m3u8
+[HD]广东新闻,https://stream1.freetv.fun/2024dc9d8ccfdb5fb2225f051ad63efdc9584be1740a701f0c43a256f0cf4039.m3u8
 [BD]揭阳综合高清,https://stream1.freetv.fun/ab05c5cfcdbcde8cd1e9fb69c51f729ebd1d38aaaeaa04355ca603caf2581a53.ctv
 [BD]晋城新闻,https://stream1.freetv.fun/da893d9b0113218f080fe13e82cae10b9502c0be8f3ca470983cc8b1722f8558.m3u8
 [HD]东莞新闻综合,https://stream1.freetv.fun/f1d20f3c5cef5eafd9c816bec781027fb28accf44dd0f3421ab35728914aecfa.m3u8
@@ -922,7 +940,7 @@ Chile"_tvg-id=""_tvg-country="Chile"_tvg-language="Spanish"_tvg-logo="https://ep
 [BD]重庆|江津新闻综合,https://stream1.freetv.fun/48e8e8d0fc6a429f90921269888907d31e377c22e5fc3018702e6a9762873a42.m3u8
 [BD]荆门新闻综合,https://stream1.freetv.fun/93151160c381a034f6cf7e560a6fa981282baea3f54a177ee39ec6c5222f5f01.m3u8
 [SD]江夏新闻综合,https://stream1.freetv.fun/b721fd17d5166827b490ce21270dce5dd9736ae6e5fc2b5795c609252f252d01.m3u8
-[VGA]长沙新闻,https://stream1.freetv.fun/aa8700c379cf79e4c6925a841198566bc104ab7497744d9e10944c2fead8721b.m3u8
+[VGA]长沙新闻,https://stream1.freetv.fun/b3a879d4107185f9d853b136307de8dafcd8934abab2e825db4bcb8903a8aa46.m3u8
 [HD]云南都市,https://stream1.freetv.fun/c7f89783268c13760aff864a0e464360ea9335ac3ef8a5ef52a354d7fd305ef2.m3u8
 
 儿童,#genre#
@@ -933,14 +951,14 @@ Chile"_tvg-id=""_tvg-country="Chile"_tvg-language="Spanish"_tvg-logo="https://ep
 [BD]广东少儿高清,https://stream1.freetv.fun/0a9adf8040861189e4fdc73c35c5ab91453a85d05d1c7f13f4faea36f6671840.ctv
 [HD]江西少儿家庭,https://stream1.freetv.fun/e96d8291fd582b22cd23c2fb27ef3544c0bea6408d44673f0e8f6afb21e068e9.m3u8
 [BD]浙江少儿,https://stream1.freetv.fun/35a0daa7713e9d18a65cc981f0cdafde70603f4435101f72eb74091d56981967.m3u8
-[SD]金鹰卡通,https://stream1.freetv.fun/d20d03fc60ad339d49e1d54e4379efc257a119c0a7ac7ab767e40d1823d7f89c.m3u8
+[VGA]金鹰卡通,https://stream1.freetv.fun/ed9479fae0bb879ac3e59c7480d35e1c0400c77f234e1c7b01ea2a84c2ec1246.m3u8
 
 音乐,#genre#
 [BD]cctv-15hd,https://stream1.freetv.fun/1031cd383a15604002b348be632cb92f416c72ec6c9aef3c255a0e82b1f5b531.m3u8
 [BD]cctv-风云音乐,https://stream1.freetv.fun/047a2351ae78b9651eb319056d0cfcc3475ee70bc8d16f034e6cb07e1793bb01.m3u8
 
 运动,#genre#
-[BD]cctv-16hd,https://stream1.freetv.fun/010660f8b3a2b00ac51eb0100b97218787dff2cb3f01d1bbe57e254d609e7c0b.m3u8
+[HD]cctv-16hd,https://stream1.freetv.fun/010660f8b3a2b00ac51eb0100b97218787dff2cb3f01d1bbe57e254d609e7c0b.m3u8
 [BD]cctv5,https://stream1.freetv.fun/8ca3e123a0d74e87f21a305af77f712600ac07ae33200d2c5c017f8d01751f36.m3u8
 [BD]cctv5,https://stream1.freetv.fun/7ceda5af3276d76ec3860488f18d6c371c1078d7f4acb77660ed3c167c729921.m3u8
 [BD]cctv5_plus,https://stream1.freetv.fun/307cd85c74b975219efe568ba329232587e9296f1ed29772d494179210b4ce08.m3u8
@@ -951,10 +969,10 @@ Chile"_tvg-id=""_tvg-country="Chile"_tvg-language="Spanish"_tvg-logo="https://ep
 [BD]广东体育,https://stream1.freetv.fun/1b51eaf416ee4be8045ce160c21c2b956788a652e03c78ea0db462d925c09459.m3u8
 
 综艺,#genre#
-[BD]cctv-3hd,https://stream1.freetv.fun/6ee87409bd6cec731bf0b2eb26577eb7f96b954e98f68fbd012885ad1159cc69.m3u8
+[HD]cctv-3hd,https://stream1.freetv.fun/6ee87409bd6cec731bf0b2eb26577eb7f96b954e98f68fbd012885ad1159cc69.m3u8
 [HD]吉林综艺文化,https://stream1.freetv.fun/6ae4ffafe3b4d1c07ff72d446295aa3a8e9112efcdc77da98792f23176e45514.m3u8
 [VGA]哈尔滨娱乐,https://stream1.freetv.fun/2bbb83987353f278de8023703a2c974ccdd5042777367191c1b91edaeab5eedd.m3u8
-[HD]广西综艺旅游,https://stream1.freetv.fun/daf3dbf6d04bf3379c9219793315c3160019d47e28323281ac04e53c4372d579.m3u8
+[BD]广西综艺旅游,https://stream1.freetv.fun/daf3dbf6d04bf3379c9219793315c3160019d47e28323281ac04e53c4372d579.m3u8
 [HD]湖南娱乐,https://stream1.freetv.fun/d823f63f178d27fa744c94a23baa86fac9d249923cf03843d769b3bae2e70a8a.m3u8
 
 知识,#genre#
@@ -1513,7 +1531,6 @@ Dorama_(576p),https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
 DUST_(1080p),https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
 EBC_Foreign_Movie,http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
 EBS_Cinema_(720p),https://rpn.bozztv.com/ebstv/ebscinema/index.m3u8
-Ekran_Movies,https://ca-rt.onetv.app/EkranMovies/index-0.m3u8?token=onetv202
 Emotion_L_(1080p),https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
 Epic_Bhojpuri_Digital_(1080p),https://cc-8hy4a26pz2uos.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/playlist.m3u8
 ETV_Cinema_(396p),https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
@@ -1550,15 +1567,6 @@ FMH_Movies_(1080p),http://45.186.254.75:8000/play/a07j/index.m3u8
 FreeTV_Movies_10_Stars,https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
 FreeTV_Movies_Feel_Good,https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
 FrightFlix_(720p),https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2229
-GEM_Bollywood,https://ca-rt.onetv.app/gembollywood/index-0.m3u8?token=onetv202
-GEM_Drama,https://ca-rt.onetv.app/gemdrama/index-0.m3u8?token=onetv202
-GEM_Drama_+,https://ca-rt.onetv.app/gemdramaplus/index-0.m3u8?token=onetv202
-GEM_Film,https://ca-rt.onetv.app/gemfilm/index-0.m3u8?token=onetv202
-GEM_Onyx,https://ca-rt.onetv.app/gemonyx/index-0.m3u8?token=onetv202
-GEM_Pixel,https://glserver1.tamashaland.com/live/aBCH96886YznRbGOiqTnnQ__/stream_0.m3u8
-GEM_Rubix,https://ca-rt.onetv.app/gemrubix/index-0.m3u8?token=onetv202
-GEM_Rubix_+,https://ca-rt.onetv.app/gemrubixplus/index-0.m3u8?token=onetv202
-GEM_TV_+,https://ca-rt.onetv.app/gemtvplus/index-0.m3u8?token=onetv202
 Ghost_TV_(712p)_[Not_24/7],https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8
 Girlfriends_Films,https://jmp2.uk/plu-66ba1e4446762a000855cd87.m3u8
 Gold_Star,https://moviethls.wns.live/hls/stream.m3u8
@@ -1586,6 +1594,7 @@ HBO_Central_Europe_HD_(1080p),http://141.94.193.53/HBO_HD/index.m3u8
 HBO_Mundi_(720p),https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8
 HBO_Pop_(720p),https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
 HBO_Signature_(720p),https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8
+HBO+_Latin_America_(1080p),http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8
 Hero_(720p)_[Not_24/7],https://live-fi.tvkaista.net/hero/live.m3u8?hd=true
 Hollywood_(1080p),http://31.148.48.15/MGM_HD/index.m3u8
 Hollywood_Ukraine_(576p),http://dtv.vol.net.ua/Hollywood-HD/index.m3u8
@@ -1661,7 +1670,6 @@ Movies_Now_HD_(576p),http://27.124.71.27/Movies_Now/index.m3u8
 Movies_Thriller_(1080p),https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
 Movies!_(480p),https://bozztv.com/dvrfl03/hdirect/hdirect-ovair1-movies!/index.m3u8
 Movies!_KPVM-LD_(480p),https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8
-MovieSmart_Turk_(576p),http://playhdnewjj.xyz:8080/recc121412/KVqfhtdJ2nQ7/174
 MovieSphere_(1080p),https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
 MovieSphere_AU_(1080p),https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8
 MovieSphere_CA,https://jmp2.uk/plu-64a3d96f060e830008af6745.m3u8
@@ -1688,7 +1696,7 @@ Nostalgia_TV_(1080p),https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8
 Novosilky_TV_(720p),https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 ON_Movies_(720p),https://freem3u.xyz/api/live/play.m3u8?vid=181
 Oscar_Movies_Bhojpuri_(720p),https://cdn.pishow.tv/ott/live/233/master.m3u8
-OSN_Movies_Action_(1080p),http://116.90.120.151:8000/play/a0ax/index.m3u8
+OSN_Movies_Action_(1080p),http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
 OSN_Movies_Hollywood_(1080p),http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
 Paramount_Movie_Channel,https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
 Paramount+_Picks,https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8
@@ -1848,10 +1856,11 @@ Star_Trek_Movies_DK,https://jmp2.uk/plu-6400c281dff38e00083f59da.m3u8
 Star_Trek_Movies_NO,https://jmp2.uk/plu-6400c228498393000878a9b7.m3u8
 START_Air_(1080p),http://176.118.197.101/START_AIR/index.m3u8
 START_World_(576p),https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv
+Starz_West_(720p),http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
+Starz_Encore_Spanish_(720p),http://168.228.44.241:9998/play/a0e1/index.m3u8
 Studio_One_+_(720p),https://cdn.pishow.tv/ott/live/276/master.m3u8
 Sundance_TV_(576i),http://92.114.85.87:8003/play/a004/index.m3u8
 Suriyan_TV_(576p),https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8
-T2_Movies,https://ca-rt.onetv.app/T2Movies/index-0.m3u8?token=onetv202
 Tamasha_(1080p),https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
 TCM_Middle_East_(1080p),http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 Telecine_Action_(1080p),http://46.151.196.223:14326
@@ -1993,6 +2002,7 @@ AccessVision_Channel_16_(720p),https://livestream.telvue.com/accvision1/f7b44cfa
 Acheloos_TV_(576p),https://acheloostv.streamings.gr/live/stream/index.m3u8
 ACTV_(Belgium)_(504p),https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8
 Addis_TV_(720p),https://rrsatrtmp.tulix.tv/addis1/addis1multi.smil/playlist.m3u8
+Aden_TV_(1080p),http://edge01.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
 Adesso_TV_(720p),https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 Aeolos_TV_(1080p),https://cdn.istoikona.com/aeolostv/live/playlist.m3u8
 Afaq_TV,https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
@@ -2000,7 +2010,7 @@ Afghan_Nobel_TV_(720p),https://live.relentlessinnovations.net:1936/afghannobeltv
 Aflak_TV_(576p),https://ncdn.telewebion.ir/aflak/live/playlist.m3u8
 Afontovo,https://stream.afontovo.ru/hd.m3u8
 Afortunadas_TV_(720p),https://cloudvideo.servers10.com:8081/8108/index.m3u8
-Afroturk_TV_(1080p),https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+Afroturk_TV_(1080p),https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8
 AFTV_(1080p),https://livestream.telvue.com/accframingham1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 AGR_FM_TV_(720p),https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8
 Aguila_TV_(1080p)_[Not_24/7],https://fox.hostlagarto.com:8081/aguilatv/playlist.m3u8
@@ -2030,7 +2040,6 @@ Al_Sharqiya_(1080p),http://185.9.2.18/chid_144/index.m3u8
 Al_Sharqiya_Min_Kabla_(1080p),https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
 Al_Wousta_TV_(1080p),https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
 Alacanti_TV_(576p)_[Not_24/7],https://streaming01.gestec-video.com/hls/artequatreAlacanti.m3u8
-Alanya_Posta_TV_(1080p),https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8
 Alawla_TV_(1080p),https://live.alawla.tv/hls/stream.m3u8
 Alb_UK_TV_(1080p)_[Not_24/7],http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8
 Alba_Carolina_TV_(1080p),https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
@@ -2047,7 +2056,7 @@ Alpo_TV,https://vs.sednastream.com:1936/alportv/alportv/playlist.m3u8
 Alsacias_Television_(720p),https://s.emisoras.tv:8081/atv/index.m3u8
 Alsat,https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(Alsat_M)/index.m3u8
 Altanto_TV_(1080p)_[Not_24/7],https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
-Altas_TV_(1080p),https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
+Altas_TV_(720p),https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8
 Altenburg_TV_(1080p),https://58de7a369a9c4.streamlock.net/abgtv/abgtv_1080p/playlist.m3u8
 Althania_(1080p),https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
 AltoAdige_TV_(720p),https://5f204aff97bee.streamlock.net/AltoAdigeTV/livestream/playlist.m3u8
@@ -2159,8 +2168,8 @@ Badakhshon_(576p),http://185.121.1.163:8083/Badakhshon/index.m3u8
 Baden_TV_(1080p)_[Not_24/7],http://badentv-stream2.siebnich.info/rtplive/btv.stream/live.m3u8
 Bahar_TV_(720p)_[Not_24/7],https://59d39900ebfb8.streamlock.net/bahartv/bahartv/playlist.m3u8
 Bahia_TV_(1080p),http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
-Bahrain_International_(720p)_[Not_24/7],https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
-Bahrain_TV_(720p)_[Not_24/7],https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8
+Bahrain_International_(1080p),http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8
+Bahrain_TV_(1080p),http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8
 Baicheng_TV,https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 Bailen_TV_(720p)_[Not_24/7],http://cpd.bailen.tv:8080/Playlist_CANAL_24H/playlist.m3u8
 Bajai_TV_(720p),https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
@@ -2168,6 +2177,7 @@ Balikpapan_TV_(720p),http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/
 Balta_TV_(768p),http://194.50.51.34/playlist.m3u8
 Banat_TV,https://www.btv.ro/hls/banat-tv.m3u8
 Band_(720p),http://170.84.165.204/BAND_HD/index.m3u8
+Band_RS_(720p),https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8
 Bandung_TV_(360p),http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
 Bangla_Vision_(720p),https://tvsen5.aynaott.com/banglavision/index.m3u8
 Bani_Vision_(720p)_[Not_24/7],https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8
@@ -2224,7 +2234,7 @@ Belarus-4_Gomel_(1080p),https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/p
 Belarus-4_Vitebsk_(1080p),https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8
 Belgorod_24_(1080p),https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
 Belle_Amie_(1080p),http://93.86.254.37:52935/live/web/playlist.m3u8
-Benguturk_TV_(1080p),http://185.234.111.229:8000/play/a05u
+Benguturk_TV_(720p)_[Not_24/7],https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 Berente_TV_(1080p),https://stream.streaming4u.hu/BerenteTV/index.m3u8
 Bergamo_TV_(1080p),https://db142859fd5541b09de25d6507f1f2d3.msvdn.net/live/S17501676/oIxAsgEEA46M/playlist_dvr.m3u8
 Berks_Community_TV_(1080p),https://livestream.telvue.com/berkscmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
@@ -2411,6 +2421,7 @@ Canalda_26_HD_[Not_24/7],https://canalda.rgradio.net:3084/live/canaldalive.m3u8
 Canale_2_Altamura_(576p)_[Not_24/7],https://59d7d6f47d7fc.streamlock.net/canale2/canale2/playlist.m3u8
 Canale_7_(480p),http://wms.shared.streamshow.it/canale7/canale7/playlist.m3u8
 Canale_Dieci_(540p)_[Not_24/7],http://37.187.142.147:1935/ch10live/high.stream/playlist.m3u8
+Canale_Italia_(720p),https://liveac915ha.streamcloud.it/channel11/playlist.m3u8
 Cananga_TV_(720p),https://cdn.streamingcpanel.com:3545/live/canangatlive.m3u8
 Cannes_Lerins_TV_(1080p),https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8
 Cao_Bang_TV_(720p),https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist.m3u8
@@ -2433,7 +2444,7 @@ Catve2_(720p),https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m
 Catve_FM_(720p)_[Not_24/7],https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
 Catve_Master_TV_(720p)_[Not_24/7],https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
 Cavi_TV_(1080p),https://broadlio.com/hls/tv/cavi-tv.m3u8
-Cay_TV_(1080i),https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
+Cay_TV_(720p),https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8
 CB_TV_Michoacan_(720p),https://5ca3e84a76d30.streamlock.net/cbtv/videoc3b3t3v3/playlist.m3u8
 CBC_TV8_(1080p)_[Not_24/7],https://1740288887.rsc.cdn77.org/1740288887/index.m3u8
 CBN_TV_(720p),https://5790d294af2dc.streamlock.net/CBNVI/CBNVI/playlist.m3u8
@@ -2468,7 +2479,6 @@ CCV_(480p),https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8
 CCX1_(1080p),http://reflect-ccx.cablecast.tv/live-9/live/stream-1/live.m3u8
 CDN_(480p),http://187.245.231.226:8000/play/a0ss/index.m3u8
 CDN_HD_(1080p),https://cdn4.wind.do/streams/cdn37/cdn37_master.m3u8
-Cekmekoy_TV_(1080p),https://cdn-cekmekoybeltv.yayin.com.tr/cekmekoybeltv/cekmekoybeltv_1080p/playlist.m3u8
 Celebes_TV_[Not_24/7],https://ams.juraganstreaming.com:5443/LiveApp/streams/celebesmedia.m3u8
 Cenovision_HD_(720p),https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8
 Center_TV_(1080p),https://eu1.streams.gr:8081/centertv/index.m3u8
@@ -2729,7 +2739,6 @@ ERT_Cosmos_Cyprus_(1080p),https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cy
 Ertis_(1080p)_[Not_24/7],https://stream.kaztrk.kz/regional/pavlodartv/index.m3u8
 ERTV_(1080p),https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
 Erz-TV_Stollberg_(576p),https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/playlist.m3u8
-Erzurum_Web_TV_(720p),https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8
 Eshragh_Network_(1080p),https://ncdn.telewebion.ir/eshragh/live/playlist.m3u8
 Espansione_TV_(576p),https://b53136fc0d724da78cac7754d601393d.msvdn.net/live/S13070333/lgUidxJCmpO3/playlist.m3u8
 Esperia_TV_(480p),http://wms.shared.streamshow.it/esperiatv/esperiatv/playlist.m3u8
@@ -2877,7 +2886,7 @@ Hato_Del_Yaque_TV_(720p)_[Not_24/7],https://streamunoapp.com:3739/live/hatodelya
 HBTV_(720p),https://reflect-huntingtonbeach.cablecast.tv/live-4/live/stream-1/live.m3u8
 HCTV_Public_Access_Channel,https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8
 HD365_TV,https://s2.netstreaming.eu/hd365.m3u8
-Hebei_TV_(2160p),https://event.pull.hebtv.com/live/live101.m3u8
+Hebei_TV_(540p),https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 Hechos_Ecuador_(1080p)_[Not_24/7],https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
 Hegyvidek_TV,https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8
 Heilongjiang_TV_(1080p),http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8
@@ -2923,7 +2932,7 @@ Huacho_Peru_TV,https://tv.huachotv.com/stream.m3u8
 Huelva_TV_(1080p),https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8
 Huila_TV_(1080p),https://server.asilivehd.com:3333/live/huilatvlive.m3u8
 Hunan_Economy_Channel,https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
-Hunat_TV_(480p)_[Not_24/7],https://59cba4d34b678.streamlock.net/canlitv/hunattv/playlist.m3u8
+Hunat_TV_(720p),https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8
 Hunedoara_1_(480p)_[Not_24/7],https://netstreaming.eu/hd1.m3u8
 Hung_Yen_TV_(480p),https://ott3.nethubtv.vn/live/hungyentv/playlist.m3u8
 IasiTV_Life_(1080p)_[Not_24/7],https://tv.streambox.ro/hls/itv/index.m3u8
@@ -2966,6 +2975,9 @@ Istoki_(1080p),https://istoki.tv/live/stream1/playlist.m3u8
 Italia_1,https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i1)/index.m3u8
 Italia_1_HD_(720p),https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
 Itel_TV_Canal_2,https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8
+ITV1_(1080p),http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
+ITV2_(1080p),http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
+ITV4_(720p),http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 ITV_(720p),http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8
 ITV_Patagonia_(720p),https://redirector.dps.live/hls/itv/playlist.m3u8
 ITVN_Europe,https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362
@@ -3018,7 +3030,6 @@ Kalu_TV_(1080p),https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa
 Kameme_TV_(1080p),https://kamemetv.co.ke/hls/ktv.m3u8
 Kan_11_(1080p),https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 Kanal_0,https://old.rn-tv.com/k0/stream.m3u8
-Kanal_3_(1080p)_[Not_24/7],https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8
 Kanal_6_(288p),https://restreamer1.tnt.ba/hls/kanal6.m3u8
 Kanal_8_(1080p),https://tv.kanal8.mk/live/kanal8.m3u8
 Kanal_12_(720p),https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
@@ -3026,14 +3037,11 @@ Kanal12_Spremberg_TV_(404p)_[Not_24/7],https://58de7a369a9c4.streamlock.net/spre
 Kanal_15_(720p)_[Not_24/7],https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
 Kanal_23_(1080p),https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
 Kanal_26_(720p)_[Not_24/7],https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
-Kanal_32_(720p)_[Not_24/7],https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8
-Kanal_33_(720p)_[Not_24/7],https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8
-Kanal_34_(720p)_[Not_24/7],https://vdo.digitalbox.xyz:3266/live/kanal34tvlive.m3u8
+Kanal_32_(720p)_[Not_24/7],https://edge.taksimbilisim.com/kanal32/bant1/playlist.m3u8
 Kanal_58_(720p)_[Not_24/7],https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
 Kanal_A,https://streamer01.xploretv.si/__cl/cg:prod/__c/A1_SI_AKANALHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
 Kanal_D_(Romania)_(480p),https://stream1.kanald.ro/iphone/knd-live.m3u8
 Kanal_Firat_(720p)_[Not_24/7],https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
-Kanal_Hayat_(1080p),https://tbn02a.ltnschedule.com/hls/nx21i.m3u8
 Kanal_Hovedstaden_(720p)_[Not_24/7],http://khkbh.dk:8080/hls/livestream/index.m3u8
 Kanal_Jadid,https://kjhls.wns.live/hls/stream.m3u8
 Kanal_S,https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
@@ -3151,7 +3159,7 @@ Libya_Al_Wataniya_(360p),https://cdn-globecast.akamaized.net/live/eds/libya_al_w
 Lider_TV_(720p),https://chankillo.agenciastreaming.com/lidertv/index.m3u8
 Lila_TV_Pencahue_(720p),https://tv.arkeo.cl:1936/radiolila/radiolila/playlist.m3u8
 Limon_TV_(1080p)_[Not_24/7],http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8
-Line_TV_(720p)_[Not_24/7],https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8
+Line_TV_(720p)_[Not_24/7],https://edge.taksimbilisim.com/linetv/bant1/playlist.m3u8
 LINQ_TV_(480p),https://ms7.mx-cd.net/dtv-09/246-2090022/Linq_Media_TV.smil/playlist.m3u8
 Litoral_Atlantico_HD_(720p),https://cdn4.streamgato.us:3595/live/litoralhdlive.m3u8
 Little_Guyana_TV_(1080p),https://video1.getstreamhosting.com:1936/8122/8122/playlist.m3u8
@@ -3282,7 +3290,7 @@ MRVTV_Channel_45_(720p),https://livestream.telvue.com/madrivervalleytv2/f7b44cfa
 MTM,https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(MTM)/index.m3u8
 MTR_(1080p),https://cdnsk003.panaccess.com/local/Ruzomberok/index.m3u8
 MTRK_(576p),https://tvcdn01.esilnet.kz/tv/mtrk/index.m3u8
-MTurk_TV_(1080p),https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8
+MTurk_TV_(720p),https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
 MTV_Chontales_(720p)_[Not_24/7],https://altair.hostingnica.net/hls/mtv_stream/index.m3u8
 MTV_Guyana_(1080p)_[Not_24/7],https://stream.mtvgy.com/mtvguyana/index.fmp4.m3u8
 MTV_Lebanon_(1080p),https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
@@ -3490,7 +3498,7 @@ Omroep_Venlo_(720p),https://d2pqcu7r58rgg1.cloudfront.net/nlpo/clr-nlpo/omroepve
 Omroep_Venray_(720p),https://d3j015sg8r68y.cloudfront.net/nlpo/clr-nlpo/omroepvenray/index.m3u8
 Omroep_Zeeland_(1080p),https://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8
 Omrop_Fryslan_(1080p)_[Not_24/7],https://s-d15f8b0b.b.cdn.bluebillywig.com/live/omropfryslan/f8f68bd5/index.m3u8
-On4_TV_(1080p),https://edge1.socialsmart.tv/on4/bant1/playlist.m3u8
+On4_TV_(1080p),https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8
 Onda_Algeciras_(576p),https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8
 Onda_Cadiz_(720p),https://ondacadiztv.es:30443/octv/24h/playlist.m3u8
 ONDA_DIGITAL_(720p),https://tv.ondadigital.pe/ondadigital/index.m3u8
@@ -3672,6 +3680,7 @@ Ready_TV_Canal_6_(720p)_[Not_24/7],https://streaming.telecablecentral.com.do/Rea
 Real_Television_(720p),https://live-evg10.tv360.bitel.com.pe/bitel/realtv/playlist.m3u8
 Record_(720p),http://170.84.165.204/Record_HD/index.m3u8
 RecordTV_Interior_SP,http://200.77.176.130:8000/udp/224.0.0.4:49152
+RecordTV_Sao_Paulo_(720p),https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 Red_America_TV_(1080p),https://edge.enhdtv.com/redamerica/index.m3u8
 Red_Digital_(1080p)_[Not_24/7],https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8
 Red_DTV_(1080p),http://15.204.246.24:8080/DTVHD/index.m3u8
@@ -3690,6 +3699,7 @@ Reflet_TV_(1080p),https://edge-a3.evrideo.tv/8f37c9f0-fe22-44f4-b64a-76ad11730da
 Regio_TV_(406p),http://tv.geniusnet.sk:8081/regiotv/pl.m3u8
 Regional_TV_Yaguaron_(1080p),https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8
 RegioPlusz_TV_(1080p),https://stream.streaming4u.hu/RegioPluszTV/index.m3u8
+Rei_TV_(1080p),https://64b16f23efbee.streamlock.net/reitv/reitv/playlist.m3u8
 REN_TV_(576p),http://31.148.5.241/kanal_11/index.m3u8
 Renome_TV_(576p),http://85.238.112.40:8810/hls_sec/online/list-renome.m3u8
 Reportero_TV_[Not_24/7],https://streamrd.cloud:5443/LiveApp/streams/J3E3REmLNBzirS9A10575071547538.m3u8
@@ -4041,7 +4051,6 @@ Tenarenses_TV_(1080p)_[Not_24/7],https://edge.essastream.com/tenarensestvrd/play
 Tenerife_Plus_TV,https://k20.usastreams.com:8081/tenerifeplus/index.m3u8
 Teve_Empresa_(720p),https://live-evg8.tv360.bitel.com.pe/bitel/tvempresaSRT/playlist.m3u8
 Tevesur_(720p),https://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8
-TGRT_Belgesel_(576p)_[Not_24/7],https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8
 Thai_Nguyen_TV_(720p),https://streaming.thainguyentv.vn/hls/livestream.m3u8
 The_Burbank_Channel_(720p),https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/burbank/G0240_009/playlist.m3u8
 The_CW_WWBT_(1080p),https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c35-amgplt0022/playlist.m3u8
@@ -4351,6 +4360,7 @@ Via_Television_(720p)_[Not_24/7],https://videoserver.tmcreativos.com:19360/cable
 ViaATV_(1080p),https://streamer01.myvideoplace.tv/streamer02/hls/ATV_DIRECT_EV_111018.m3u8
 ViaOccitanie_(540p)_[Not_24/7],https://streamer01.myvideoplace.tv/streamer02/hls/MDS_VIA_PAD_301117.m3u8
 viaTelePaese_(720p),https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
+Video_Mediterraneo_(1080p),https://vdnwndmsc1-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8
 Vidusdaugavas_Televizija_(576p),https://straume.vdtv.lv/vdtv2/index.m3u8
 Vii_MEDIA_(1080p),https://viimedia.akamaized.net/viimedia/master.m3u8
 Villa_Altagracia_TV_(1080p),https://cdn.streamrd.cloud/watch/villa-altagracia-tv.m3u8
@@ -4695,9 +4705,6 @@ Fuego_TV_[Not_24/7],https://streamunoapp.com:3553/live/cromtvlive.m3u8
 Fun_Vision_(1080p),https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
 FUSION_TV_(1080p),https://edge20.vedge.infomaniak.com/livecast/ik:fusiontv/manifest.m3u8
 Galactica_TV,https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8
-GEM_24B,https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202
-GEM_Mifa,https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202
-GEM_Mifa_+,https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202
 Genial_TV_(720p),https://v1.tustreaming.cl/genialtv/index.m3u8
 Gigant_FM_(720p),https://video.uitzending.tv:19360/gigantfm/gigantfm.m3u8
 GMTV_(1080p),https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341
@@ -4748,7 +4755,7 @@ Klape_i_Tambure_TV_(1080p),https://stream.cmctv.hr:49998/kit/live.m3u8
 Klara_(720p),https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8
 KN_Music_TV_(1080p),https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 KpopTV_Play_(720p),https://live.kpoptv.top/cdn/index.m3u8
-Kral_Pop_TV_(720p),https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
+Kral_Pop_TV_(720p),https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
 Kronehit_(1080p),https://bitcdn-kronehit.bitmovin.com/v2/hls/playlist.m3u8
 Kuriakos_Music_(1080p),http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8
 La_98.1_TV_(720p)_[Not_24/7],https://6019dcac4147f.streamlock.net:9443/la98/Invosa/playlist.m3u8
@@ -4948,6 +4955,7 @@ Radio_FM_Mundo_Quito_(1080p),https://video2.makrodigital.com/fmmundo/fmmundo/pla
 Radio_Fx_Net_(720p),https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8
 Radio_Hit_FM_TV_(720p),https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8
 Radio_Ideal_(720p)_[Not_24/7],https://www.idealfm104-7.com/hls/0/stream.m3u8
+Radio_Italia_TV_(576p),https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
 Radio_JND_(1080p),https://radiojnd.cdn.hostin.cc/radiojnd/playlist.m3u8
 Radio_Karolina_TV_(720p),https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8
 Radio_La_Kalle_96.9_FM_Bogota_(1080p),http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8
@@ -5341,7 +5349,7 @@ Atlantico_Television_(1080p),https://live.atlanticotelevision.com/hls/hi/index.m
 ATV+_(1080p),http://45.171.108.253:8888/ATV/index.m3u8
 Awaaz_India_TV_(720p)_[Not_24/7],https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
 Aznews_TV_(720p)_[Not_24/7],https://edge1.socialsmart.tv/aznews/smil/playlist.m3u8
-B1,https://hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8
+B1_HD_(1080i),https://hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8
 Balafon_TV,https://broadcasting-channels.com:9044/hls/test.m3u8
 BandNews_(1080p),https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8
 Bangla_Jago_(720p),https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
@@ -5563,7 +5571,7 @@ Guatevision_(1080p),http://200.115.120.1:8000/play/ca066/index.m3u8
 Gugbang_TV_(1080p)_[Not_24/7],http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
 Gujarat_First_(1080p),https://live1.ottlive.co.in/gujaratfirst/index.m3u8
 Gulistan_News_(1080p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/030a117c40d84ca99ac8927d3e2a1eec/index.m3u8
-Guneydogu_TV_(720p),https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
+Guneydogu_TV_(720p),https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8
 Haber61_TV_(720p)_[Not_24/7],https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
 Haber_Global_(720p)_[Not_24/7],https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 Haberturk_TV_(720p)_[Not_24/7],https://tv.ensonhaber.com/haberturk/haberturk.m3u8
@@ -5675,6 +5683,7 @@ Lokmat_Bharat_(1080p),https://stream.ottlive.co.in/lokmatbharat/index.m3u8
 Lokshahi_News_(576p),https://mumt05.tangotv.in/87NeALx2LOKSAAHI/index.m3u8
 Lolwe_TV_(576p)_[Not_24/7],https://goliveafrica.media:9998/live/62580e144eb43/index.m3u8
 LRT_Radijas_(1080p),https://stream-live.lrt.lt/radijas/master.m3u8
+LuaLua_TV_(1080p),http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
 M95_Television_Marbella_(1080p)_[Not_24/7],https://limited2.todostreaming.es/live/m95-livestream.m3u8
 M_Nadu_TV_(576p),https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8
 M_News_(1080p),https://cdn.rabta.stream/M-News/index.m3u8
@@ -5977,6 +5986,7 @@ Swadesh_News_(720p),https://cdn.pishow.tv/ott/live/465/master.m3u8
 Swaraj_Express_SMBC_(576p),https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8
 Syri_(720p),https://stream.syritv.al/live/syritv/playlist.m3u8
 Syria_TV_(1080p),https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+Syrian_News_Channel_(1080p),http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
 T13_En_Vivo_(1080p),https://redirector.dps.live/hls/t13/playlist.m3u8
 T_News_(720p),https://cdn.pishow.tv/ott/live/385/master.m3u8
 Tamil_Janam_(576p),https://mumt01.tangotv.in/O5aw8Zn3JANAMTVTAMIL/index.m3u8
@@ -6027,9 +6037,10 @@ TRT_World_HD,https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 TSi,http://181.114.57.246:4000/play/9w2G3HTtuTmrtgPZ/index.m3u8
 TSN_TeleSondrio_News_(480p)_[Not_24/7],https://59d8c0cee6f3d.streamlock.net/tsn/tsn_mobile/playlist.m3u8
 TTV_News,https://live.wcetv.com/hls/master-ttvnews.m3u8
-TurkHaber_TV_(720p),https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
+TurkHaber_TV_(1080p),https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
 Turno_(720p),https://redirector.dps.live/hls/turno/playlist.m3u8
 TV_2_News,https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=937818566
+TV3_(Algeria)_(1080p),http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
 TV5_Kannada_(576p),https://mumt07.tangotv.in/zHjX9OFlTV5KANNADA/index.m3u8
 TV5Monde_Info_(1080p),http://91.235.255.32:8001/1:0:1:2CA:14B4:13E:820000:0:0:0
 TV5_News_(576p),https://cdn.pishow.tv/ott/live/387/master.m3u8
@@ -6373,9 +6384,6 @@ Game_Show_Network_(720p)_[Not_24/7],https://a-cdn.klowdtv.com/live2/gsn_720p/pla
 Gangaur_TV_(1080p),https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8
 Gardenias_TV_(720p)_[Not_24/7],https://stream.oursnetworktv.com/latin/gardeniasTv/playlist.m3u8
 Gaviota_TV_[Not_24/7],https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
-GEM_Entertainment,https://ca-rt.onetv.app/gementertainment/index-0.m3u8?token=onetv202
-GEM_River,https://ca-rt.onetv.app/gemriver/index-0.m3u8?token=onetv202
-GEM_River_+,https://ca-rt.onetv.app/gemriverplus/index-0.m3u8?token=onetv202
 Geordie_Shore_(Germany),https://jmp2.uk/plu-619263ee9541940007d20d60.m3u8
 Geordie_Shore_(Germany)_GB,https://jmp2.uk/plu-65c4960d11ced7000812c433.m3u8
 Geordie_Shore_(Sweden)_DK,https://jmp2.uk/plu-6442512cee6a2f0008d3351f.m3u8
@@ -6428,6 +6436,7 @@ Iris_HD_(1080p),https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/i
 Island_Luck_TV_(720p),https://cdn3.wowza.com/5/dFA0TmRpeFdNVXhT/NetUp/ILTV.stream/playlist.m3u8
 Italia_2_(480p),https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8
 ITN_(576p),https://str001.peotv.lk/ndrm/live/itn/master.m3u8
+ITV3_(1080p),http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 iTV_HD,https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8
 Jade_(1080p),http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
 JARABACOA_TV_(1080p)_[Not_24/7],https://streaming.jarabacoatv.com/Jarabacoa_tv/playlist.m3u8
@@ -6445,7 +6454,7 @@ kabel_eins,https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
 Kalaignar_Murasu_(396p),https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/murasu_nim_https/050522/murasu/playlist.m3u8
 Kanal_4,https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4207254686
 Kanal_5_(Denmark),https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1022014852
-Kanal_7_(720p),https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8
+Kanal_7_(1080p)_[Not_24/7],https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 Kanal_7_Avrupa_(720p)_[Not_24/7],https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 Kanal_D_Drama_(1080p),http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
 Kasargod_Vision_(576p)_[Not_24/7],https://live.skystream.in/live/kasaragodvsn/index.m3u8
@@ -6462,6 +6471,7 @@ KNino_(1080p),https://ats-edge-iqui-1.live.clarovtrcdn.vtrplay.com/kninohdchi/vx
 Kora_TV,https://s3.tvdatta.com:3700/live/jjrtvlive.m3u8
 KRGV-TV_5.2_(720p),https://d3svnrf3rmq619.cloudfront.net/krgv-live/smil:krgv-somos.smil/playlist.m3u8
 Kurdsat_(1080p),https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
+La5_(1080p),https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8
 La_Melinkana_TV_(720p),https://v1.tustreaming.cl/melinkana/index.m3u8
 La_Nuestra_(1080p),https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/playlist.m3u8
 La_Potente_Radio_TV,https://latamvdo.com:3626/hybrid/play.m3u8
@@ -6508,7 +6518,6 @@ Mango_(India)_(576p),https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m
 Mango_Mobile_TV_(1080p),https://amg01911-mangotv-amg01911c1-xiaomi-in-1270.playouts.now.amagi.tv/playlist/amg01911-mangomassmedia-mangotv-xiaomiin/playlist.m3u8
 Manoranjan_Prime_(576p),https://cdn.pishow.tv/ott/live/1474/master.m3u8
 Manoranjan_TV_(720p),https://cdn.pishow.tv/ott/live/1013/master.m3u8
-Manoto,https://ca-rt.onetv.app/manototv/index-0.m3u8?token=onetv202
 Mansudae_Television_(1080i)_[Not_24/7],https://live.koryocdn.org/mansudae/index.m3u8
 Marutam_TV_(1080p),https://mntv.livebox.co.in/mntvhls/live.m3u8
 Mas_adrenalina,https://jmp2.uk/plu-687fea9a4fa995eff284a1c8.m3u8
@@ -6906,8 +6915,8 @@ Akaal_Channel_(396p),https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_
 Al_Hayat_TV_(720p),https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
 Al_Horreya_TV_(1080p),http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8
 Al_Maaref_TV_(1080p),https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
-Al_Quran_Al_Kareem_TV_(720p),http://m.live.net.sa:1935/live/quran/gmswf.m3u8
-Al_Sunnah_Al_Nabawiyah_TV_(720p),http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
+Al_Quran_Al_Kareem_TV_(1080p),https://m3u8-byte.alwaysdata.net/live/7.m3u8
+Al_Sunnah_Al_Nabawiyah_TV_(1080p),https://m3u8-byte.alwaysdata.net/live/6.m3u8
 Al_Wafa_Tarim_(720p),https://ammedia.siar.us/ammedia/live/playlist.m3u8
 Al_Wilayah_(720p),https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
 Al-Aimma_TV_(1080p),https://alaimma.tv/live/index.m3u8
@@ -7496,6 +7505,9 @@ Sayare_TV_(720p)_[Not_24/7],https://goliveafrica.media:9998/live/636dedfa327d7/i
 SBN_TV_(720p),https://watch.sardius.media/channels/Ea867F3e1F56B06/site_c5402f016A/live.m3u8
 SBN_TV_Global_(720p),https://watch.sardius.media/channels/Ea867F3e1F56B06/site_8D363D13Eb/live.m3u8
 SBN_TV_International_(720p),https://watch.sardius.media/channels/Ea867F3e1F56B06/site_09a4778E89/live.m3u8
+Scientology_Network_(1080p),https://stream6.scientology.org/master.m3u8
+Scientology_Network_KSCN-TV_(1080p),https://stream-losangeles.scientology.org/master.m3u8
+Scientology_Network_WFTT-TV_(1080p),https://stream-tampa.scientology.org/master.m3u8
 Seraphim_TV_[Not_24/7],https://restream.churchtv247.co.za/Apostle/Hggc@24/1.m3u8
 Shalom_(1080p),https://d2c4zqo2rb5uf1.cloudfront.net/master.m3u8
 Shalom_Global_(1080p),https://d28xtgmk9tfk6b.cloudfront.net/master.m3u8
@@ -7687,7 +7699,6 @@ Astroscience_(576p),https://yuppnimrestreammum.akamaized.net/181224/smil:astrote
 Atacama_TV,https://v2.tustreaming.cl/atacamatv/tracks-v1a1/mono.ts.m3u8
 Atambua_TV_(720p),http://122.248.43.242:1935/ATAMBUATV/_definst_/myStream/playlist.m3u8
 Atrina_TV,https://atrihls.wns.live/hls/stream.m3u8
-ATV_Avrupa_(576p),https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8
 ATV_Spirit_(360p),https://streamservers.atv.hu/atvliveedge/_definst_/atvstream_2_aac/playlist.m3u8
 AVA_Media_(1080p),http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8
 Avar_TV_(1080p),https://avr.host247.net/live/AvarTv/playlist.m3u8
@@ -7736,7 +7747,6 @@ Bibel_TV_(720p),https://bibint01.iptv-playoutcenter.de/bibint01/bibint01.stream_
 Bibel_TV_Impuls_(720p),https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3u8
 Big_Asia_(720p),http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
 Big_Planet_(576p),https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv
-Big_Ten_Network_(720p),http://23.237.104.106:8080/USA_BTN/index.m3u8
 Big_Time_Plus_(1080p),https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
 Bigtime_(720p),https://103f01c3ff79408e83c9212f8a374ecc.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_BjgtjmeDarmoweFilmy/playlist.m3u8
 Bike_Channel_HD_(1080p),https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8
@@ -7766,7 +7776,6 @@ Bruzz_(720p),https://hls-origin01-bruzz.cdn02.rambla.be/main/adliveorigin-bruzz/
 BST_(1080p),http://bst.bratsk.ru/hls/bst2/index.m3u8
 Bucovina_TV_(576i),https://www.bucovinatv.ro/proxy/video/playlist.m3u8
 Buin_Somos_Todos_(720p)_[Not_24/7],https://bst.buin.cl/0.m3u8
-Bursa_TV_(720p)_[Not_24/7],https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8
 Buzzfeed_Unsolved_(720p),https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883099
 BVC,https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8
 BX1_(504p),https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/index.m3u8
@@ -7890,7 +7899,7 @@ Elektrika_TV_(1080p),https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
 Energy_(1080p),https://ncdn.telewebion.ir/baenergy/live/playlist.m3u8
 ES_TV_(720p),https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
 Estacion_TV_(720p),https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/playlist.m3u8
-ETV_Manisa_(1080p)_[Not_24/7],https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8
+ETV_Manisa_(1080p)_[Not_24/7],https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8
 Faros_TV2_(480p),https://s1.cystream.net/live/faros2/playlist.m3u8
 Fast1_(576p),https://cdn.pishow.tv/ott/live/10008/master.m3u8
 Fast_TV_(720p),https://live-manifest.production-public.tubi.io/live/e7be5ad5-9044-4151-95d4-a9aae10ab0a5/playlist.m3u8
@@ -7917,7 +7926,6 @@ Hamedan_TV_(1080p),https://ncdn.telewebion.ir/sina/live/playlist.m3u8
 Hamoon_TV_(1080p),https://ncdn.telewebion.ir/hamoon/live/playlist.m3u8
 Hard_Knocks_Fighting_Championship_(720p),https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
 HBO+_(720p),https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8
-HBO+_Latin_America_(1080p),http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8
 Hellenic_TV_(720p)_[Not_24/7],https://l5.cloudskep.com/hellenictv/htv/playlist.m3u8
 Hewad_TV_(720p)_[Not_24/7],http://51.210.199.58/hls/stream.m3u8
 HGTV_(Czech_Republic),http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8
@@ -7928,7 +7936,7 @@ Homeful_US_(1080p),https://amg00090-blueantcanada-amg00090c4-samsung-au-819.play
 HOY_Infotainment_(1080p),https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 HSTV_(720p),https://live.castmaxcloud.com/live/hstv.m3u8
 Hunan_TV_(2160p),http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-Icel_TV_(720p)_[Not_24/7],https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8
+Icel_TV_(1080p)_[Not_24/7],https://edge.taksimbilisim.com/iceltv/bant1/playlist.m3u8
 Ici_Radio-Canada_Tele_CBAFT-DT,https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8
 Ici_Radio-Canada_Tele_CBFT-DT_(1080p),https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 Ici_Radio-Canada_Tele_CBKFT-DT,https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8
@@ -8088,7 +8096,6 @@ Pura_Palabra_(718p)_[Not_24/7],https://59825a54e4454.streamlock.net:8443/william
 Pursuit_Channel_(720p),https://a-cdn.klowdtv.com/live3/pursuit_720p/playlist.m3u8
 Puthuyugam_TV_(576p),https://mumt04.tangotv.in/m18aqlK4PUTHUYUGAMTV/index.m3u8
 Q'hubo_TV_(410p)_[Not_24/7],https://5e85d90130e77.streamlock.net/6024/6024/playlist.m3u8
-Qaf_TV_(1080p),https://customer-9vqui33qma2rownb.cloudflarestream.com/7792e558fe54e23bdd4b462ec275cdba/manifest/video.m3u8
 Qazvin_TV_(576p),https://ncdn.telewebion.ir/qazvin/live/playlist.m3u8
 Qianjiang_Channel,rtmp://splay-qukan.cztv.com/live/1792059352668052?auth_key=1886667371-a351173879224e5fbbb4412bf9f96eff-0-de13c2186941a507a27a3438213d2169
 Qinghai_TV_(576p),http://39.134.115.163:8080/PLTV/88888910/224/3221225727/index.m3u8
@@ -8118,6 +8125,7 @@ Radio_Iglesias_(576p),http://wms.shared.streamshow.it/visualradio/mp4:visualradi
 Radio_Iglesias_Sardegna_(576p),https://59d7d6f47d7fc.streamlock.net/visualradio/visualradio/playlist.m3u8
 Radio_Number_One_(720p)_[Not_24/7],https://56b50ada2d659.streamlock.net/RN1TV/livestream/playlist.m3u8
 Radio_Popular_TV,https://tv.arkeo.cl:19360/8052/8052.m3u8
+Radio_Radio_TV_(720p),https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_abeef7b0903711eeb7c62796fbf7de76/index.m3u8
 Radio_Rancagua_FM_(720p),https://tv.arkeo.cl:1936/radiorancagua/radiorancagua/playlist.m3u8
 Radio_Ritmo_FM_(1080p)_[Not_24/7],https://panel.tvstream.cl:1936/8046/8046/playlist.m3u8
 Radio_Studio_Delta_TV_(1080p)_[Not_24/7],https://5ce9406b73c33.streamlock.net/RSD/ngrp:livestream_all/playlist.m3u8
@@ -8323,9 +8331,6 @@ SBT_Rondonopolis_(720p),https://video09.logicahost.com.br/sbtroo/sbtroo/playlist
 SBT_TV_(720p),http://122.155.12.107:1935/live/sbt_tv_aac_300/playlist.m3u8
 Schie_TV_(576i),https://d2n2i1jp4j20kw.cloudfront.net/nlpo/clr-nlpo/schietv/index.m3u8
 Sci_Fi_(Poland)_(1080p),http://92.114.85.87:8003/play/a007/index.m3u8
-Scientology_Network_(1080p),https://stream6.scientology.org/master.m3u8
-Scientology_Network_KSCN-TV_(1080p),https://stream-losangeles.scientology.org/master.m3u8
-Scientology_Network_WFTT-TV_(1080p),https://stream-tampa.scientology.org/master.m3u8
 SCTV2_SD_(720p),https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
 SCTV3_(720p),https://vtvgolive-sctvdrm.vtvdigital.vn/bsod999cuteptgyoutuber/1234567890/manifest/sctv3/master.m3u8
 SCTV4_(720p),https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8
@@ -8421,8 +8426,6 @@ Star_Asia_(720p),http://103.250.28.74:8000/play/a010/index.m3u8
 Star_TV_(Turkiye)_(720p),https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
 Star_World_Middle_East_(720p),http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
 Stars_TV_(1080p),http://92.114.85.87:8001/play/a00o/index.m3u8
-Starz_West_(720p),http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
-Starz_Encore_Spanish_(720p),http://168.228.44.241:9998/play/a0e1/index.m3u8
 Stereo_5_TV_(720p),https://stream1.aswifi.it/stereo5/live/index.m3u8
 Stopklatka_TV,http://92.114.85.87:8018/play/a004/index.m3u8
 Story_Television_KPVM-LD_(480p),https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/playlist.m3u8
@@ -8629,7 +8632,6 @@ Trinitas_TV_(576i),https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8
 TRK_Aleks_(576p),http://46.46.112.223/live/livestream1.m3u8
 TRT_1_(1440p),https://tv-trt1.medya.trt.com.tr/master.m3u8
 TRT_2_(1440p),https://tv-trt2.medya.trt.com.tr/master.m3u8
-TRT_3_(1080p),https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243
 TRT_Avaz_(720p),https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 TRT_Kurdi_(720p),https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 TRT_Turk_(720p),https://tv-trtturk.medya.trt.com.tr/master.m3u8
@@ -8645,12 +8647,10 @@ TUDN_(Mexico)_(1080p),https://streaming.alwaysdata.net/tudn.php
 Tunevision_(1080p)_[Not_24/7],https://cdn.streamhispanatv.net:3852/live/tunevisionlive.m3u8
 Turan_TV_(576p),https://fs.uplink.kz/turan_tv/mono.m3u8?token=onlinetv
 Turbo_TV_(1080p),https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8
-Turksat_Tanitim_(1080p),http://176.65.153.26:6004/play/a02s/index.m3u8
 TV_1_Oberosterreich_(1080p),https://streaming10.huberwebmedia.at/LiveApp/streams/238985177034727564068269_adaptive.m3u8
 TV_2,https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2646088747
 TV_2/Bornholm_(1080p)_[Not_24/7],https://livecdn.euw1-0005.jwplive.com/live/sites/J42OBHtp/media/vvNWt4O9/live.isml/.m3u8
 TV_2_Fyn_(1080p),https://cdn.jwplayer.com/live/broadcast/igp9r9oc.mpd
-TV3_(Denmark),https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4096804646
 TV3+,https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3897746736
 TV4_(Poland)_(1080p),http://46.149.222.219:18002/tv4hd
 TV_4_(1080p),https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
@@ -8669,9 +8669,9 @@ TV9_(Slovakia),https://dash4.antik.sk/live/test_tv9/playlist.m3u8
 TV_9_Nusantara_(720p),https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 TV_16_Toronto_(720p)_[Not_24/7],http://rtmp.smartstream.video:1935/capco/tv29/playlist.m3u8
 TV38_Sudost-Niedersachen_(1080p),https://h057.video-stream-hosting.de/tv38-live/_definst_/smil:livestream.smil/playlist.m3u8?ref=
-TV_41_(720p)_[Not_24/7],http://stream.taksimbilisim.com:1935/tv41/bant1/TV41.m3u8
+TV_41_(720p)_[Not_24/7],https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8
 TV_42_(1080p),https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
-TV_52_(720p)_[Not_24/7],https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8
+TV_52_(720p)_[Not_24/7],https://edge.taksimbilisim.com/tv52/bant1/playlist.m3u8
 TV78_(720p),https://streamtv.cdn.dvmr.fr/TV78/ngrp:tv78.stream_all/master.m3u8
 TV_264_(1080p),https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
 TV_A_Critica_(1080p),https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
@@ -8780,7 +8780,7 @@ TVN_7_(720p),http://91.226.96.110:5555/tvn7/index.m3u8
 TVN_14_(720p)_[Not_24/7],http://tvn.obix.tv:1935/TVN/CH14.stream_720p/playlist.m3u8
 TVN_Fabula_(720p),http://91.226.96.110:5555/tvnfabula/index.m3u8
 TVN_Style_(720p),http://91.226.96.110:5555/tvnstyle/index.m3u8
-TVNET_(Latvia)_(360p),https://player.tvnet.lv/stream/amlst:61659/playlist.m3u8
+TVNET_(360p),https://player.tvnet.lv/stream/amlst:61659/playlist.m3u8
 TVP1_(1080p),http://91.226.96.110:5555/tvp1/index.m3u8
 TVP2,http://46.149.222.219:18002/tvp2hd
 TVP_Info,https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8
@@ -8801,7 +8801,6 @@ UATV_(1080p)_[Not_24/7],https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m
 Ucayalina_de_Television_(720p),https://live-evg11.tv360.bitel.com.pe/bitel/utv/playlist.m3u8
 Ugra-TV_(1080p),https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
 UGTV_(720p),https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8
-Ulke_TV,http://217.174.229.138:8000/play/a0el
 Ultra_TV_Puebla_(720p)_[Not_24/7],https://5e50264bd6766.streamlock.net/telemetrika2/smil:telemetrika2.smil/playlist.m3u8
 Umbria_TV_(576p)_[Not_24/7],https://umbriatv.stream.rubidia.it:8083/live/umbriatv/playlist.m3u8
 Umm_TV_(576p),https://live-us1.thaimomo.com/live-as/chtvb-2/playlist.m3u8
@@ -9019,7 +9018,7 @@ Boing_(Italy)_HD_(1080p),https://boing.akamaized.net/6380392800112/eu-central-1/
 Boing_(Spain),http://digisat.ddns.net:4022/udp/239.0.5.177:8208
 Boom_(576p),https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8
 Boomerang_(France)_HD_(720p),http://41.205.93.154/BOOMERANG/index.m3u8
-Boomerang_(United_States)_(720p),http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+Boomerang_(United_Kingdom)_(1080p),http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
 Box_Kids_TV_(720p),http://170.83.49.66:8083/BOXKIDSHD/index.m3u8
 Brat_TV_(1080p),https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8
 Bravo!_Kids_TV,https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8
@@ -9074,9 +9073,8 @@ FOMO,https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlis
 Forever_Kids,https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8
 France_4_(1080p),https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
 Fujian_Children's_Channel,http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
+FunBox_(1080p),http://186.148.196.100:8000/play/a00d
 Garfield_and_Friends,https://jmp2.uk/plu-677f927554f43dad4b3258aa.m3u8
-GEM_Junior,https://ca-rt.onetv.app/gemjunior/index-0.m3u8?token=onetv202
-GEM_Kids,https://ca-rt.onetv.app/gemkids/index-0.m3u8?token=onetv202
 Giggle_Mug_(576p),https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8
 Gloob_(576p),http://45.235.0.78/Gloob/playlist.m3u8
 Gloob_Web_[Not_24/7],https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8
@@ -9203,6 +9201,7 @@ Ryzhiy_(576p),http://31.148.48.15/Rizhiy/index.m3u8
 SBT_Kids_(1080p),https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8
 Shandong_TV_Children's_Channel_(406p),http://livealone302.iqilu.com/iqilu/sepd.m3u8
 Skwad_Play_(1080p),https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
+Sky_Kids_(720p),http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
 Smotrim_100%_Detskoe_(1080p),https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
 Smurf_TV_(1080p),https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8
 SpongeBob_Schwammkopf_(720p),https://jmp2.uk/plu-5d00e8adaab96b5635b2a005.m3u8
@@ -9229,6 +9228,7 @@ TiJi_(576p),http://flussonic.linkintel.ru/tiji/index.m3u8
 Tiny_Pop_(1080p),https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
 TNT_Kids_TV_(288p),https://restreamer1.tnt.ba/hls/tntkids.m3u8
 Tom_And_Jerry_(720p)_[Not_24/7],https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
+Tooncast_Brasil,https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
 ToonGoggles_(720p),https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8
 Tortues_Ninja_TV_(720p),https://jmp2.uk/plu-62e9566e27ce19000732ec85.m3u8
 Totally_Turtles,https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8
@@ -9291,6 +9291,7 @@ Anthony_Bourdain:_Parts_Unknown,https://jmp2.uk/plu-69173ce8abd4703b27f71d44.m3u
 Antiques_Roadshow_UK_(1080p),https://bbc-antiquesroadshowuk-1-us.roku.wurl.tv/playlist.m3u8
 Are_We_There_Yet?_(1080p),https://amg00353-lionsgatestudio-arewethereyet-samsunguk-6h2ju.amagi.tv/playlist/amg00353-lionsgatestudio-arewethereyet-samsunguk/playlist.m3u8
 At_Home_with_Family_Handyman_(720p),https://d1ik2p49apxqjf.cloudfront.net/playlist.m3u8
+Atreseries_Internacional_(1080i),http://45.5.117.57:8999/play/a0gk/index.m3u8
 Auction_Hunters_(Sweden)_DK,https://jmp2.uk/plu-62da73c4ec46c000070f4cb1.m3u8
 Auction_Hunters_(Sweden)_NO,https://jmp2.uk/plu-62da7159ca8f220008032730.m3u8
 AVA_Series,https://avaserieshls.wns.live/hls/stream.m3u8
@@ -9368,7 +9369,6 @@ Fear_Factor_(1080p),https://amg00627-banijaygroup-fearfactor-samsungau-9vdod.ama
 Feel_Good_Drama,https://jmp2.uk/plu-65775af3b3801200084a3aa4.m3u8
 Frasier,https://jmp2.uk/plu-62f4f90e39183b000769f12b.m3u8
 Frequence_Novelas_(1080p),https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
-GEM_Series_+,https://ca-rt.onetv.app/gemseriesplus/index-0.m3u8?token=onetv202
 Ghost_Dimension,https://jmp2.uk/plu-619e1bb3e9af5a0007f235ad.m3u8
 Ghost_Hunters_(1080p),https://amg00353-amg00353c30-samsung-au-3440.playouts.now.amagi.tv/playlist.m3u8
 Gunsmoke,https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8
@@ -9625,7 +9625,7 @@ Aleph_Business_(1280p),https://streamw.m.ro/Aleph/ngrp:Alephbiz.stream_all/playl
 Ameritrade_(1080p)_[Not_24/7],https://tdameritrade-vizio.amagi.tv/playlist.m3u8
 Atameken_Business_(576p),https://fs.uplink.kz/atameken/mono.m3u8?token=onlinetv
 Ausbiz_TV_(720p)_[Not_24/7],https://d9quh89lh7dtw.cloudfront.net/public-output/index.m3u8
-Bloomberg_HT_(720p),https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8
+Bloomberg_HT_(720p),https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web
 Bloomberg_TV_(1080p),http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
 Bloomberg_TV_+_(2160p),https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8
 Bloomberg_TV_Asia_(720p),https://bloomberg.com/media-manifest/streams/asia.m3u8
@@ -9754,6 +9754,7 @@ Bicolor+_(720p),https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/play
 Bicolor+_Premium_2_(720p),https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
 Bicolor+_Premium_3_(720p),https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
 Bicolor+_Premium,https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
+Big_Ten_Network_(720p),http://23.237.104.106:8080/USA_BTN/index.m3u8
 Billiard_TV_(1080p),https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
 Boks_TV_(720p),http://31.148.48.15/Boks_TV/index.m3u8
 Brondby_TV,https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8
@@ -9807,6 +9808,7 @@ Eleven_Sports_3_(1080p),http://92.114.85.87:8002/play/a00g/index.m3u8
 Eleven_Sports_4_(1080p),http://92.114.85.87:8002/play/a00h/index.m3u8
 Entel_Gol+_(1080p),http://186.33.57.100:8000/play/a2il/index.m3u8
 Equidia_(1080p),https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
+EQUtv_(576p),https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8
 ESPN_2_HD_(720p),http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 ESPN_2_Latin_America_Colombia_(1080p),http://38.211.118.56:50002/play/a0fa/index.m3u8
 ESPN_3_(1080p),http://190.83.2.182:8090/ESPN3/index.m3u8
@@ -9896,7 +9898,6 @@ FUEL_TV_US_(1080p),https://amg01074-fueltv-amg01074c1-firetv-us-3150.playouts.no
 Futbol_(1080p),http://185.121.1.163:8083/FootballHD/index.m3u8
 FUTV_(1080p),http://45.228.234.9:8000/play/a06o/index.m3u8
 Game+_(720p),https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
-GEM_Fit,https://ca-rt.onetv.app/gemfit/index-0.m3u8?token=onetv202
 Glory_Kickboxing_Poland_(720p),https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
 Golazo_Network_(720p),https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
 Golf_+_(1080p),http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8
@@ -9915,6 +9916,10 @@ K19,https://1853185335.rsc.cdn77.org/K192/tv/playlist.m3u8
 Kabaddi_24x7_(720p),https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8
 KHL_(720p),http://31.148.48.15/KHL_TV/index.m3u8
 Kozoom_TV_(1080p),https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
+KSA_Sports_1_(1080p),https://m3u8-byte.alwaysdata.net/live/9.m3u8
+KSA_Sports_2_(1080p),https://m3u8-byte.alwaysdata.net/live/10.m3u8
+KSA_Sports_3_(1080p),https://m3u8-byte.alwaysdata.net/live/16.m3u8
+KSA_Sports_4_(1080p),https://m3u8-byte.alwaysdata.net/live/17.m3u8
 KTV_Sport_(1080p),https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
 KTV_Sport_Plus_(1080p),https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
 L1_(1080p),http://45.4.1.201:8000/play/a1ai/index.m3u8
@@ -9997,7 +10002,6 @@ Polsat_Sport_Premium_1,http://46.149.222.219:18002/polsatsportpremium1
 Polsat_Sport_Premium_2,http://46.149.222.219:18002/polsatsportpremium2
 Premier_Sports_2_(1080p),https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
 Premier_Sports_(1080p),https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
-Prima_PPV_3_(576p),https://rundle.tv/proxy5.php?src=https://pulse1.sanseny001.shop/puki2/usergendxpk2s6utg0l.m3u8
 Prima_Sport_1_(576p),http://91.235.165.117:8001/play/a07x/index.m3u8
 Prima_Sport_2_(576p),http://91.235.165.117:8001/play/a07y/index.m3u8
 Prima_Sport_3_(576p),http://91.235.165.117:8001/play/a07z/index.m3u8
@@ -10086,7 +10090,7 @@ TNT_Sports_Premium_HD,https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8
 Tour_Spot_TV_(1280p)_[Not_24/7],https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8
 TR_Sport_(480p),https://livetr.teleromagna.it/mia/live/playlist.m3u8
 Trace_Sport_Stars_(1080p),https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
-TRT_Spor_(720p),https://corestream.siteyaptim.live/trt-spor/index.m3u8
+TRT_Spor_(1440p),https://tv-trtspor1.medya.trt.com.tr/master.m3u8
 TRT_Spor_Yildiz_(1440p),https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 TSN_The_Ocho_(1080p),https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
 Turf_Movil_(720p),https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
@@ -10174,7 +10178,6 @@ EPlanet_TV,https://eplhls.wns.live/hls/stream.m3u8
 FBI_Files,https://jmp2.uk/plu-62bdaa32a1b2fd00076693e8.m3u8
 Forensic_Files,https://jmp2.uk/plu-62e92392a3e6270007f562e8.m3u8
 Francophonie24_(1080p),https://5421175365ea3.streamlock.net/live/smil:switch.smil/playlist.m3u8
-GEM_Nature,https://ca-rt.onetv.app/gemnature/index-0.m3u8?token=onetv202
 Get.factual_(720p),https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
 Histoire_TV_(720p),https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
 Historia_Y_Vida_(720p),https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8
@@ -10373,13 +10376,12 @@ El_Mueble_(720p),https://jmp2.uk/plu-690dd10a37b131228d76d5b1.m3u8
 ETV_Life_(1080p),https://d2dgecfolnmfcv.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_LIFE_H264-5_cloud_in/index.m3u8
 Fashion&LifeStyle_(1080p),http://31.148.48.15/Fashion_One_HD/index.m3u8
 FashionBox,https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
-FashionTV_(Russia)_(1080p),http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
+FashionTV_(Brazil)_(720p),https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8
 FashionTV_Europe_(1080p),https://68f1accef2154d2195cae87dec183843.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_FashionTV/playlist.m3u8
 FashionTV_Paris_L'Original_(1080p),https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
 FashionTV_Secrets_(1080p),https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1
-Fortuna_TV_(720p),https://edge1.socialsmart.tv/ftvturk/bant1/playlist.m3u8
+Fortuna_TV_(1080p),https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
 FYI_(1080p),https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0
-GEM_Life,https://ca-rt.onetv.app/gemlife/index-0.m3u8?token=onetv202
 Global_Fashion_Channel_(1080p),https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8
 Guide_Love_TV_(720p),https://video1.getstreamhosting.com:1936/8056/8056/playlist.m3u8
 HANDICAP_TV,https://srv.webtvmanager.fr:3697/stream/play.m3u8
@@ -10525,7 +10527,6 @@ MRT_2,https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(MRT_2)/inde
 MRTV_NRC,https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8
 Museum_TV_French,https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01492-secomsasmediart-museumtv-eng-samsungit/playlist.m3u8
 Nat_Geo_People_(576i),http://92.114.85.87:8016/play/a003/index.m3u8
-Natural_TV_(720p)_[Not_24/7],http://broadcasttr.com:1935/naturaltv/bant1/playlist.m3u8
 Nei_Monggol_TV_2_Mongolian_Culture_Channel,http://1.24.190.98:10080/hls/40/index.m3u8
 Nigbati_(720p)_[Not_24/7],https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8
 NTA_International_(576p)_[Not_24/7],https://api.visionip.tv/live/ASHTTP/visiontvuk-entertainment-ntai-hsslive-25f-4x3-MB/playlist.m3u8
@@ -10572,6 +10573,7 @@ UCV_TV_(720p),https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/playlist.m3u
 USMPTV_(720p),http://187.102.210.46/USMP/index.m3u8
 Verso_TV,https://verso.coopcom.cl/live/SHf6GLCpn4hDSpWdzaDzgX0ciU82/index.m3u8
 Wedding_TV,https://stream.cp.ets-sistemi.it:1936/profservtv/profservtv/playlist.m3u8
+Yemen_Shabab_Channel_(576p),http://edge01.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8
 
 Comedy,#genre#
 13_Humor_(1080p),https://origin.dpsgo.com/ssai/event/cKWySXKgSK-SzlJmESkOWw/master.m3u8
@@ -10632,7 +10634,6 @@ FailArmy_Italy_(720p),https://failarmy-international-it.samsung.wurl.tv/playlist
 FailArmy_Poland_(720p),https://bd93cfed.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZhaWxBcm15X0hMUw/playlist.m3u8
 FailArmy_UK_(720p),https://failarmy-international-gb.samsung.wurl.tv/playlist.m3u8
 Funny_AF,https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8
-GEM_Comedy,https://ca-rt.onetv.app/gemcomedy/index-0.m3u8?token=onetv202
 HAHA_TV,https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8
 Humor_Mill_(1080p),https://du1gyxfing4ke.cloudfront.net/scheduler/scheduleMaster/152.m3u8
 In_Puii_Mei_(576p),https://live77cdn2.antenaplay.ro/live2_fast/ch7/stream.m3u8
@@ -10993,8 +10994,6 @@ STVE_Telebasica_(1080p),https://streamingcws30.com/suyapa/videosuyapa/playlist.m
 Tele_UV_[Not_24/7],https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8
 Televisao_Academica_(576i),https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8
 TRT_EBA_(720p),https://tv-e-okul01.medya.trt.com.tr/master.m3u8
-TRT_EBA_Ilkokul_(720p),https://tv-e-okul00.medya.trt.com.tr/master.m3u8
-TRT_EBA_Lise_(720p),https://tv-e-okul02.medya.trt.com.tr/master.m3u8
 TUTV_(1080p),https://livestream.telvue.com/templeuni1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 TV_BUAP_(1080p),https://tvenvivo.buap.mx/livestream/stream/index.m3u8
 TV_Cuatro_4.4_(1080p),https://5ca3e84a76d30.streamlock.net/tv44gto/tv44gto.smil/.m3u8
@@ -11283,6 +11282,7 @@ ANTENNA_Anime,https://live.antenna-tv.com/anime/index.m3u8
 ANTENNA_Cartoons,https://live.antenna-tv.com/multfilmy/index.m3u8
 Crunchyroll_(720p),https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
 DreamWorks_Channel_Asia_(1080p),https://cdn12.178.indevs.in/163189/dreamworks
+DreamWorks_Channel_Latin_America_Brazil_(720p),https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8
 Dreiko_TV_(720p)_[Not_24/7],https://cloudvideo.servers10.com:8081/8020/index.m3u8
 EnerGeek_(1080p),https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26
 EnerGeek_FAN_(720p),https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26
@@ -11369,7 +11369,6 @@ Food_Network_(Romania)_HD_(1080i),http://92.83.151.161:8808/play/a050/index.m3u8
 Food_Network_EMEA_(720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
 Food_Network_Latin_America_(1080p),http://168.196.127.137:6001/play/a09v/index.m3u8
 Foody_(1080p),https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
-GEM_Food,https://ca-rt.onetv.app/gemfood/index-0.m3u8?token=onetv202
 Gordon_Ramsay's_Hell's_Kitchen,https://jmp2.uk/plu-62ea45010d0611000839868c.m3u8
 Gusto_TV_(1080p),https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8
 Hungry_(720p),https://dos35knl8v49a.cloudfront.net/v1/food/samsungheadend_us/latest/main/hls/playlist.m3u8
@@ -11413,7 +11412,6 @@ Classic_TV_Crime_Drama,https://jmp2.uk/plu-61325c4f982acd000723287e.m3u8
 Classic_TV_Drama,https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8
 Classic_TV:_Families,https://jmp2.uk/plu-61325d18f5166c00081b84e0.m3u8
 Classic_TV:_Families_CA,https://jmp2.uk/plu-62e91af00c43540007f2bb43.m3u8
-GEM_Classic,https://ca-rt.onetv.app/gemclassic/index-0.m3u8?token=onetv202
 Hogan's_Heroes,https://jmp2.uk/plu-68939e206727ec919bb39061.m3u8
 MacGyver,https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8
 MacGyver_LatAm,https://jmp2.uk/plu-63eb95baa99571000898a078.m3u8
@@ -11437,7 +11435,7 @@ The_Andy_Griffith_Show_CA,https://jmp2.uk/plu-62e9145ec07f2a00070e68dc.m3u8
 The_Archive_(1080p),https://linear-1080.frequency.stream/dist/cineverse/1080/hls/master/playlist.m3u8
 The_Carol_Burnett_Show_(1080p),https://vizioaaaa-carol-burnett-vizio-xam92.amagi.tv/playlist/vizioAAAA-carol-burnett-vizio/playlist.m3u8
 The_Love_Boat,https://jmp2.uk/plu-5f7794a788d29000079d2f07.m3u8
-Thikrayat_TV_(1080p),https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8
+Thikrayat_TV_(1080p),https://m3u8-byte.alwaysdata.net/live/3.m3u8
 TVN3_(1080p),https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8
 TVS_Cipher_Network_(360p),https://rpn.bozztv.com/gusa/gusa-tvsmystery/index.m3u8
 TVS_Classic_Movies_(288p),https://rpn.bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8
@@ -11596,7 +11594,7 @@ Boligkjop_i_blinde,https://jmp2.uk/plu-63c6a1c46d126a000760b91c.m3u8
 Boligkob_i_blinde,https://jmp2.uk/plu-63c6a27a4faf1c0007b48f7b.m3u8
 Buying_Blind_Denmark,https://jmp2.uk/plu-63c6a7544faf1c0007b496d7.m3u8
 Food_Food_(1080p),https://d2lk5u59tns74c.cloudfront.net/out/v1/ffc601b3dc8d41c5b09115702538d75a/index.m3u8
-Gambero_Rosso_Channel_(720p),https://jmp2.uk/plu-6971fc07c945e6e4e5bc46bf.m3u8
+Gambero_Rosso_Channel_(1080p),https://amg14891-amg14891c3-amgplt0033.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14891-amg14891c3-amgplt0033/playlist.m3u8
 Koch'en_pa_toppen,https://jmp2.uk/plu-660d667519ca71000849a1e1.m3u8
 MasterChef_Danmarks_storste_madtalenter,https://jmp2.uk/plu-61c19edbf535220007075c4e.m3u8
 Med_kniven_for_struben,https://jmp2.uk/plu-63e3b33e8795f300087e6a46.m3u8
@@ -11629,7 +11627,8 @@ Cartoon_Network_Latin_America_North_Atlantic_(1080p),http://45.173.12.70:8000/pl
 Cartoon_Network_Latin_America_South_Atlantic_(1080p),http://158.172.217.18:8000/play/a03a/index.m3u8
 Cartoon_Network_MENA_(720p),http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
 Cartoon_Network_Western_Europe_Portugal_(1080p),https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec
-Cartoonito_HD_(720p),https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
+Cartoonito_(Italy)_HD_(720p),https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
+Cartoonito_(United_Kingdom)_(576p),http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
 Cartoonito_Latin_America_(1080p),http://45.173.12.70:8000/play/a0hh
 Cartoonito_Latin_America_Brazil_(720p),https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8
 Cartoonito_MENA_(720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
@@ -11751,7 +11750,6 @@ Unisul_TV_(720p),https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
 
 Documentary;Series,#genre#
 City_Eden_KinoDok_[Not_24/7],https://cityeden.catcast.tv/content/38354/index.m3u8
-GZT_(1080p),https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8
 Pluto_TV_Aliens,https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8
 Pluto_TV_American_True_Crime,https://jmp2.uk/plu-692ebafce72f03e07e7df985.m3u8
 Pluto_TV_Tough_Jobs,https://jmp2.uk/plu-600acaff5f2d6e000745effb.m3u8
@@ -12005,7 +12003,7 @@ Culture;General;Music;News,#genre#
 Online_TV_Nusantara_(720p)_[Not_24/7],https://5bf7b725107e5.streamlock.net/onlinetvnusantara/onlinetvnusantara/playlist.m3u8
 
 Education;Religious,#genre#
-Paighan_TV_(1080p),http://116.90.120.151:8000/play/a00h/index.m3u8
+Paighan_TV,https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8
 Telepace_3_(1080p),https://932y4273djv8-hls-live.mariatvcdn.it/teleradiopace3/d2274c22e9ee09eb2eda01ed0496f8f5.sdp/playlist.m3u8
 
 Classic;Culture,#genre#
