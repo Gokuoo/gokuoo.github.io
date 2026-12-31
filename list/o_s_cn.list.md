@@ -1,4 +1,4 @@
-# List for **iptv.org stream China**(Rollback)
+# List for **iptv.org stream China**
 
 > M3U: [o_s_cn.m3u](/o_s_cn.m3u), TXT: [o_s_cn.txt](/txt/o_s_cn.txt)
 
@@ -367,4 +367,4 @@
 | 361 | CHC Action | IPv4 直链 | <http://27.41.251.17:1080/hls/523/index.m3u8> |
 | 362 | Global Travel Channel | IPv4 直链 | <http://120.76.248.139/live/bfgd/4200000147.m3u8> |
 
-Updated at **Thu Dec 31 2026 12:00:40 GMT+0000 (Coordinated Universal Time)**
+Updated at **Thu Dec 31 2026 20:49:26 GMT+0000 (Coordinated Universal Time)**
